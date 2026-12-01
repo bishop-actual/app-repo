@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "1 Dec 09:19 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "1 Dec 14:52 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.94",
+          "buildVersion": "94",
+          "date": "2026-12-01T14:52:56Z",
+          "localizedDescription": "Loading's ticks true to what's loading; one film where two had one name and year\n\n- A part ticked stayed ticked whatever came after: Silo's series, read\n  after the other sources', showed Series done at 22,800 of 40,376 still\n  loading. A part that runs on for more than two seconds now loses its\n  tick (a spinner again) till it's through; a moment's blip doesn't\n- With nothing running, the line above says Updating, not the same line\n  as the one under it\n- The same film from two sources showed twice (\"Fuze\" 2026) where the\n  sources gave it different TMDB ids: one's a lookup that landed on\n  another film of that name. The same name in the same year is one film\n  now, its sources together, as on the TV; years apart, they stay two",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build94/weavr-ios-1.0-build94.ipa",
+          "size": 35178528,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.93",
           "buildVersion": "93",
@@ -144,15 +153,6 @@
           "localizedDescription": "Sources on three lines; the Duo's Search, Settings and WeavrLink full screen\n\n- Every source list (iPhone, iPad, Apple TV, the player's): the source,\n  then its pills (quality, picture, sound), then what makes it another\n  version (an edition, Silo's part and file) or a channel's provider and\n  group. The pills wrap where there are many; the iOS sheet sized to fit.\n- The Duo: Search, Settings and WeavrLink take the whole screen rather\n  than a sheet floating short of its edges with the strip cutting into\n  it. Search and Settings draw their own top row (name, Done, the search\n  field the width of the page), as the Duo's pages do; WeavrLink's TV\n  settings button sits by the switcher, out of the strip.\n- The chip layout moved to the shared code, for both apps.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build74/weavr-ios-1.0-build74.ipa",
           "size": 23424829,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.73",
-          "buildVersion": "73",
-          "date": "2026-11-22T14:08:11Z",
-          "localizedDescription": "Silo plays as the TV app does\n\n- Asked as the TV app asks: its features (playback_plan_v3 only) and its\n  list of what it plays, word for word (the original, a progressive copy\n  or HLS; MKV, DTS, TrueHD and the rest); only the device named as it is.\n- One player for it all, as the TV app: VLC, through the relay that adds\n  the sign-in. Apple's player only for Dolby Vision (Settings) or where\n  Apple's player alone is chosen; no sniffing first.\n- A title's best version in Silo's own order within a resolution.\n- The keep-alive every 15 seconds, as the TV app.\n- A session that started but won't play: Silo asked why while it's still\n  open, logged, then closed. The log says who played it, how long Silo\n  took and how it's sent.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build73/weavr-ios-1.0-build73.ipa",
-          "size": 23415175,
           "minOSVersion": "18.0"
         }
       ]
