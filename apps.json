@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "1 Dec 15:50 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "1 Dec 16:57 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.96",
+          "buildVersion": "96",
+          "date": "2026-12-01T16:57:40Z",
+          "localizedDescription": "WeavrLink widget: TVs found on the Wi-Fi to pick; the signing shown in the app\n\n- Edit Widget's TV list closed at once: nothing to list (the app's TVs\n  didn't reach the widget). Failing those, it now lists the Weavr TVs\n  answering on the Wi-Fi as weavr.local, by their names, and a widget just\n  added starts on the first.\n- WeavrLink › ••• › Home Screen widget says how the widget and the app\n  were signed (app group, shared keychain, profile), read from the app's\n  own bundle — what decides whether the widget can see the paired TV, or\n  start — with \"Copy widget details\" for the full report.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build96/weavr-ios-1.0-build96.ipa",
+          "size": 33386235,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.95",
           "buildVersion": "95",
@@ -144,15 +153,6 @@
           "localizedDescription": "ThreadPlayer, Weavr's own player (Settings > Playback > Player): every format, Dolby Vision 5, 7 and 8, DTS and TrueHD to 7.1, styled ASS subtitles, AV1, Picture in Picture, AirPlay. Also: episode descriptions open out, iPhone plays in landscape with a rotate button, gentler on providers, Copy from your Weavr TV fixed.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build80/weavr-ios-1.0-build80.ipa",
           "size": 32140024,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.76",
-          "buildVersion": "76",
-          "date": "2026-11-22T19:33:18Z",
-          "localizedDescription": "Grid build fixes: argument order, the circuit's own point type, board map",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build76/weavr-ios-1.0-build76.ipa",
-          "size": 23530864,
           "minOSVersion": "18.0"
         }
       ]
