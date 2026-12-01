@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "27 Nov 15:06 GMT · Weavr on Apple TV",
+      "subtitle": "1 Dec 09:18 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.66",
+          "buildVersion": "66",
+          "date": "2026-12-01T09:18:46Z",
+          "localizedDescription": "WeavrLink widget: the TV on the Home Screen, small, medium and large\n\n- Small: how the stream's doing — the TV and whether it's playing (a\n  green, amber or red dot), what's on, its picture (4K, 1080p…) and frame\n  rate, the bitrate, the sound, and the TV's buffer\n- Medium: what's on too — its picture, title and line under it, the\n  stream in a line, how far in (or LIVE), and play or pause\n- Large: the controls as well — back 10s, stop, play or pause, on 10s and\n  the next source; for a channel the one before and after, stop and\n  refresh. A tap's sent to the TV as the remote sends it, then the widget\n  looks again\n- Tapping the widget opens WeavrLink\n- The TV's asked itself, over the home network, every couple of minutes\n  while something's on (iOS decides), and whenever what's on changes in\n  the app. Not answering: what it was last seen playing\n- The TV paired in Weavr is left for the widget in the app group, with\n  the app's colours. Where the signing doesn't share the group, the\n  widget's own settings (hold it, Edit Widget) take the TV's address and\n  code: WeavrLink's ... menu, Home Screen widget, shows and copies them\n- The build writes the app group into the app and the widget (signed ad\n  hoc) for a signer that keeps it; it never fails the build",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build66/weavr-appletv-1.0-build66.ipa",
+          "size": 31581925,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.65",
           "buildVersion": "65",
@@ -292,15 +301,6 @@
           "localizedDescription": "Silo plays as the TV app does\n\n- Asked as the TV app asks: its features (playback_plan_v3 only) and its\n  list of what it plays, word for word (the original, a progressive copy\n  or HLS; MKV, DTS, TrueHD and the rest); only the device named as it is.\n- One player for it all, as the TV app: VLC, through the relay that adds\n  the sign-in. Apple's player only for Dolby Vision (Settings) or where\n  Apple's player alone is chosen; no sniffing first.\n- A title's best version in Silo's own order within a resolution.\n- The keep-alive every 15 seconds, as the TV app.\n- A session that started but won't play: Silo asked why while it's still\n  open, logged, then closed. The log says who played it, how long Silo\n  took and how it's sent.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build46/weavr-appletv-1.0-build46.ipa",
           "size": 22342366,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.45",
-          "buildVersion": "45",
-          "date": "2026-11-22T08:31:28Z",
-          "localizedDescription": "Blur unwatched episodes, for every show or one show at a time\n\n- Settings > Playback > Films & series: Blur unwatched episodes. Pictures\n  of episodes not watched (nor started) are blurred on a show's page, so\n  they give nothing away; watched and started ones show as they are.\n- Each show can choose for itself: the \"...\" by its season (iPhone, iPad)\n  or Hide spoilers / Spoilers hidden by its buttons (Apple TV). A show's\n  choice that matches the setting for every show is no choice of its own:\n  it follows that setting from then on. Kept per profile.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build45/weavr-appletv-1.0-build45.ipa",
-          "size": 22326585,
           "minOSVersion": "18.0"
         }
       ]
