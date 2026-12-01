@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "1 Dec 19:28 GMT · Weavr on Apple TV",
+      "subtitle": "1 Dec 20:15 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.71",
+          "buildVersion": "71",
+          "date": "2026-12-01T20:15:57Z",
+          "localizedDescription": "Everything on ThreadPlayer: Silo, server conversions, the Grid, radio, books\n\nWith ThreadPlayer chosen (the default), what still went elsewhere now\nplays on it too:\n- Silo: whatever it sends (the original, a copy, a conversion), its\n  sign-in sent by ThreadPlayer; no VLC through the relay behind it (a\n  copy that won't play goes on to the next copy). In the Grid as well.\n- A server's conversion (Allow server transcoding): on ThreadPlayer, not\n  Apple's player.\n- Radio and audiobooks (LibriVox, Silo, Audiobookshelf, downloaded): on\n  ThreadPlayer, a station played as live.\nAirPlay still goes out through Apple's player, ThreadPlayer repackaging\nfor it: the only way to send a picture to an AirPlay screen.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build71/weavr-appletv-1.0-build71.ipa",
+          "size": 31603283,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.70",
           "buildVersion": "70",
@@ -292,15 +301,6 @@
           "localizedDescription": "ThreadPlayer: the opened line's name no longer clashes with the demuxer it opened",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build56/weavr-appletv-1.0-build56.ipa",
           "size": 31439497,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.54",
-          "buildVersion": "54",
-          "date": "2026-11-26T04:24:22Z",
-          "localizedDescription": "Log: the app not responding noted as it happens; pages noted on the TV\n\n- A watchdog on the main thread (both apps): stuck 4 s or more is noted\n  with the memory in use, again every 10 s while it lasts; responding\n  again after 8 s or more is a \"Stopped responding for N s\" line with\n  what it was doing. Paused while the app's in the background\n- A run that ended stuck says so at the next start (\"stopped responding\n  and was ended\"), with what was on screen before it; the end message\n  says tvOS on the TV, not iOS\n- Noted as they open: the TV's menu pages, and Settings > Sport's pages,\n  so a stall there shows where it was",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build54/weavr-appletv-1.0-build54.ipa",
-          "size": 31331220,
           "minOSVersion": "18.0"
         }
       ]
