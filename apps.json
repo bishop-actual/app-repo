@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "1 Dec 16:57 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "1 Dec 19:28 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.97",
+          "buildVersion": "97",
+          "date": "2026-12-01T19:28:12Z",
+          "localizedDescription": "Xtream films: asked for as the TV asks, and given the TV's time to start\n\n- A source left on its default user agent sent \"Weavr/1.0 (Apple)\";\n  the TV's This box sends an Android TV box's. A provider that doesn't\n  know an agent can leave its stream unanswered (\"nothing came in 14s\" on\n  ThreadPlayer, then VLC). Streams now go as the TV box (the TV's own\n  default), named \"TV box (as the TV)\"; \"Weavr on Apple\" keeps the old\n  one for a provider that wants it.\n- A film or episode gets half a minute to start, as on the TV, before the\n  next way's tried: it was given up on at 14 seconds and opened again on\n  VLC, a second connection a one-stream account can refuse. Channels keep\n  their limit. Each opening gets the start limit (the watchdog's new\n  startupThreshold), playback the usual one.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build97/weavr-ios-1.0-build97.ipa",
+          "size": 33392941,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.96",
           "buildVersion": "96",
@@ -144,15 +153,6 @@
           "localizedDescription": "Log: the app not responding noted as it happens; pages noted on the TV\n\n- A watchdog on the main thread (both apps): stuck 4 s or more is noted\n  with the memory in use, again every 10 s while it lasts; responding\n  again after 8 s or more is a \"Stopped responding for N s\" line with\n  what it was doing. Paused while the app's in the background\n- A run that ended stuck says so at the next start (\"stopped responding\n  and was ended\"), with what was on screen before it; the end message\n  says tvOS on the TV, not iOS\n- Noted as they open: the TV's menu pages, and Settings > Sport's pages,\n  so a stall there shows where it was",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build81/weavr-ios-1.0-build81.ipa",
           "size": 32165266,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.80",
-          "buildVersion": "80",
-          "date": "2026-11-25T18:59:13Z",
-          "localizedDescription": "ThreadPlayer, Weavr's own player (Settings > Playback > Player): every format, Dolby Vision 5, 7 and 8, DTS and TrueHD to 7.1, styled ASS subtitles, AV1, Picture in Picture, AirPlay. Also: episode descriptions open out, iPhone plays in landscape with a rotate button, gentler on providers, Copy from your Weavr TV fixed.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build80/weavr-ios-1.0-build80.ipa",
-          "size": 32140024,
           "minOSVersion": "18.0"
         }
       ]
