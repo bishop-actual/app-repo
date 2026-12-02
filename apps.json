@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 19:35 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "2 Dec 20:31 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.106",
+          "buildVersion": "106",
+          "date": "2026-12-02T20:31:42Z",
+          "localizedDescription": "Song finder: ask the engine from the main actor",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build106/weavr-ios-1.0-build106.ipa",
+          "size": 33490370,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.104",
           "buildVersion": "104",
@@ -144,15 +153,6 @@
           "localizedDescription": "WeavrLink: sync the Library between phone and TV, both ways, adding only\n\n- Sync Library with the TV (the phone's TV settings, and the TV menu on\n  the remote): the phone's Library goes to the TV, which adds what it\n  hasn't got and sends its own back, which the phone adds likewise —\n  both end up with the same, nothing taken away from either\n- What's synced: Library channels, films and series; films, series and\n  episodes watched; where you'd got to in each (the later of the two);\n  the watchlist. For the profile in use on each\n- Says how many came in each way (a toast, and the log); the TV says so\n  on screen too",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build88/weavr-ios-1.0-build88.ipa",
           "size": 32391660,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.87",
-          "buildVersion": "87",
-          "date": "2026-11-26T16:06:56Z",
-          "localizedDescription": "Folders: locked ones blurred under a padlock; a name on the tile only when asked\n\n- A locked folder shows its own face (its picture, posters, logo or\n  genre) under a heavy blur with a padlock over it, not a blank tile\n- Show its name on the folder: a switch for each folder (in Edit folder,\n  and in the phone's editor for a TV's folders), off unless switched on —\n  the picture alone. A folder with nothing to show yet has its name all\n  the same; a genre's face keeps the name it's drawn with",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build87/weavr-ios-1.0-build87.ipa",
-          "size": 32339669,
           "minOSVersion": "18.0"
         }
       ]
