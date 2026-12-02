@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 19:53 GMT · Weavr on Apple TV",
+      "subtitle": "2 Dec 20:31 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.79",
+          "buildVersion": "79",
+          "date": "2026-12-02T20:31:29Z",
+          "localizedDescription": "Song finder: ask the engine from the main actor",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build79/weavr-appletv-1.0-build79.ipa",
+          "size": 31636180,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.77",
           "buildVersion": "77",
@@ -292,15 +301,6 @@
           "localizedDescription": "WeavrLink: the remote restyled, smoother and more polished\n\n- WeavrLink as the page's title; the TV in its own card under it (its\n  name, a dot and \"Connected\"), tap it to switch TVs; TV settings, the\n  guide, Library sync and the rest under the ... button\n- What's playing in one card: its picture full width (a poster or a\n  channel's logo whole on a blur of itself), the title, the episode or\n  programme, the source in a pill, and a scrubber with a white thumb\n  that grows as it's held (a live channel: how far into the programme,\n  start and end times)\n- The transport as plain glyphs either side of one big accent play\n  button, the play and pause swapping with an animation: films back to\n  the start, 10 seconds either way, stop; live the channel before and\n  after, stop and refresh\n- Volume on the same slider; Guide, Library, Reload, Song and Sleep as\n  round buttons beneath\n- Sources, Up next (Details for a film), Stream, Library and Search in\n  an inset tab bar whose selection slides across: the sources numbered,\n  best first, the one in use ringed and marked Active, tap to switch;\n  the stream's health right there rather than in a sheet; the guide's\n  programme on now marked and its progress shown\n- Soft cards with continuous corners throughout, buttons that press\n  down, and a light tap under the finger; the pairing page to match",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build62/weavr-appletv-1.0-build62.ipa",
           "size": 31527326,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.61",
-          "buildVersion": "61",
-          "date": "2026-11-27T05:50:53Z",
-          "localizedDescription": "WeavrLink: sync the Library between phone and TV, both ways, adding only\n\n- Sync Library with the TV (the phone's TV settings, and the TV menu on\n  the remote): the phone's Library goes to the TV, which adds what it\n  hasn't got and sends its own back, which the phone adds likewise —\n  both end up with the same, nothing taken away from either\n- What's synced: Library channels, films and series; films, series and\n  episodes watched; where you'd got to in each (the later of the two);\n  the watchlist. For the profile in use on each\n- Says how many came in each way (a toast, and the log); the TV says so\n  on screen too",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build61/weavr-appletv-1.0-build61.ipa",
-          "size": 31527325,
           "minOSVersion": "18.0"
         }
       ]
