@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 16:25 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "2 Dec 18:33 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.103",
+          "buildVersion": "103",
+          "date": "2026-12-02T18:33:46Z",
+          "localizedDescription": "Player: its own slim volume level, not the system's in the Dynamic Island\n\nThe volume buttons during playback brought up iOS's indicator in the\nDynamic Island, over the picture. A system volume control is kept in the\nplayer, invisible and out of the way — which tells iOS the app shows the\nvolume itself — and the player shows its own slim level at the left for\na moment and a half each time the volume changes.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build103/weavr-ios-1.0-build103.ipa",
+          "size": 33439200,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.101",
           "buildVersion": "101",
@@ -144,15 +153,6 @@
           "localizedDescription": "WeavrLink: the Apple TV's shelves and folders from the phone, photos included\n\n- The Apple TV answers the phone's shelf editor at last (it sent no\n  shelves and turned every change down): shelves added, renamed, moved,\n  hidden, shaped; folders added, renamed, moved, featured, hidden; an\n  AIOMetadata install's catalogues imported\n- Add a folder on the phone offers what the TV has: its Silo collections\n  and libraries and its provider's categories (asked of the TV), and the\n  streaming services and genres, ticked and added in one go\n- A folder's picture from the phone: an address, or a photo from the\n  phone's library, made no bigger than it's shown and sent to the TV,\n  which keeps it; its own, never replaced by the source's\n- Swipe a folder to lock it with the TV's category PIN, or unlock it",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build86/weavr-ios-1.0-build86.ipa",
           "size": 32339690,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.85",
-          "buildVersion": "85",
-          "date": "2026-11-26T11:45:14Z",
-          "localizedDescription": "Sport tiles near-square, as every tile in the app\n\nThe game cards' corners as the posters' (16 to the tiles' 3), and their\nLIVE and channel badges shaped as a poster's badges.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build85/weavr-ios-1.0-build85.ipa",
-          "size": 32282187,
           "minOSVersion": "18.0"
         }
       ]
