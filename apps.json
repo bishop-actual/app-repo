@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 18:03 GMT · Weavr on Apple TV",
+      "subtitle": "2 Dec 18:29 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.76",
+          "buildVersion": "76",
+          "date": "2026-12-02T18:29:42Z",
+          "localizedDescription": "Player: its own slim volume level, not the system's in the Dynamic Island\n\nThe volume buttons during playback brought up iOS's indicator in the\nDynamic Island, over the picture. A system volume control is kept in the\nplayer, invisible and out of the way — which tells iOS the app shows the\nvolume itself — and the player shows its own slim level at the left for\na moment and a half each time the volume changes.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build76/weavr-appletv-1.0-build76.ipa",
+          "size": 31613454,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.75",
           "buildVersion": "75",
@@ -292,15 +301,6 @@
           "localizedDescription": "Folders: locked ones blurred under a padlock; a name on the tile only when asked\n\n- A locked folder shows its own face (its picture, posters, logo or\n  genre) under a heavy blur with a padlock over it, not a blank tile\n- Show its name on the folder: a switch for each folder (in Edit folder,\n  and in the phone's editor for a TV's folders), off unless switched on —\n  the picture alone. A folder with nothing to show yet has its name all\n  the same; a genre's face keeps the name it's drawn with",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build60/weavr-appletv-1.0-build60.ipa",
           "size": 31476543,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.59",
-          "buildVersion": "59",
-          "date": "2026-11-26T13:07:25Z",
-          "localizedDescription": "WeavrLink: the Apple TV's shelves and folders from the phone, photos included\n\n- The Apple TV answers the phone's shelf editor at last (it sent no\n  shelves and turned every change down): shelves added, renamed, moved,\n  hidden, shaped; folders added, renamed, moved, featured, hidden; an\n  AIOMetadata install's catalogues imported\n- Add a folder on the phone offers what the TV has: its Silo collections\n  and libraries and its provider's categories (asked of the TV), and the\n  streaming services and genres, ticked and added in one go\n- A folder's picture from the phone: an address, or a photo from the\n  phone's library, made no bigger than it's shown and sent to the TV,\n  which keeps it; its own, never replaced by the source's\n- Swipe a folder to lock it with the TV's category PIN, or unlock it",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build59/weavr-appletv-1.0-build59.ipa",
-          "size": 31477565,
           "minOSVersion": "18.0"
         }
       ]
