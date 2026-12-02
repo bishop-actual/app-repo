@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 16:25 GMT · Weavr on Apple TV",
+      "subtitle": "2 Dec 18:03 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.75",
+          "buildVersion": "75",
+          "date": "2026-12-02T18:03:10Z",
+          "localizedDescription": "Settings › Playback: a back-up player behind ThreadPlayer, off unless asked\n\nWith everything on ThreadPlayer, a channel or station it can't start\n(the radio's, and some channels', like \"24\" on Space Station) has nothing\nbehind it — VLC used to play those unseen. \"Back-up player\" (with\nThreadPlayer chosen; off as set, everything on ThreadPlayer): on, what\nThreadPlayer can't start plays on VLC, or Apple's player for HLS, and\nthe Log says so — Silo's too. For while ThreadPlayer's live start is\nbeing put right; the Log now says where it stops.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build75/weavr-appletv-1.0-build75.ipa",
+          "size": 31613454,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.74",
           "buildVersion": "74",
@@ -292,15 +301,6 @@
           "localizedDescription": "WeavrLink: the Apple TV's shelves and folders from the phone, photos included\n\n- The Apple TV answers the phone's shelf editor at last (it sent no\n  shelves and turned every change down): shelves added, renamed, moved,\n  hidden, shaped; folders added, renamed, moved, featured, hidden; an\n  AIOMetadata install's catalogues imported\n- Add a folder on the phone offers what the TV has: its Silo collections\n  and libraries and its provider's categories (asked of the TV), and the\n  streaming services and genres, ticked and added in one go\n- A folder's picture from the phone: an address, or a photo from the\n  phone's library, made no bigger than it's shown and sent to the TV,\n  which keeps it; its own, never replaced by the source's\n- Swipe a folder to lock it with the TV's category PIN, or unlock it",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build59/weavr-appletv-1.0-build59.ipa",
           "size": 31477565,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.58",
-          "buildVersion": "58",
-          "date": "2026-11-26T11:45:36Z",
-          "localizedDescription": "Sport tiles near-square, as every tile in the app\n\nThe game cards' corners as the posters' (16 to the tiles' 3), and their\nLIVE and channel badges shaped as a poster's badges.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build58/weavr-appletv-1.0-build58.ipa",
-          "size": 31447018,
           "minOSVersion": "18.0"
         }
       ]
