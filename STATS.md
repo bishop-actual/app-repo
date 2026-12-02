@@ -1,6 +1,6 @@
 # Download stats
 
-Updated 2 Dec 07:32 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
+Updated 2 Dec 08:32 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
 
 ## Overview
 
@@ -9,7 +9,7 @@ Updated 2 Dec 07:32 GMT, every hour. Counts are GitHub's downloads of each relea
 | iOS | 1.0.100 | 2 Dec 05:00 GMT | 27 | 79 | 286 |
 | tvOS | 1.0.73 | 2 Dec 05:00 GMT | 17 | 45 | 167 |
 | Android | 1.0.481 | 27 Nov 15:31 GMT | 6 | 24 | 71 |
-| Android dev | 1.0.483 | 2 Dec 06:26 GMT | 2 | 9 | 9 |
+| Android dev | 1.0.483 | 2 Dec 06:26 GMT | 3 | 10 | 10 |
 
 ## Last 24 hours
 
@@ -29,9 +29,9 @@ Updated 2 Dec 07:32 GMT, every hour. Counts are GitHub's downloads of each relea
 | tvOS 1.0.69 | 1 Dec 16:57 GMT | 2 |
 | tvOS 1.0.70 | 1 Dec 19:27 GMT | 2* |
 | tvOS 1.0.73 | 2 Dec 05:00 GMT | 2 |
+| Android dev 1.0.483 | 2 Dec 06:26 GMT | 2 |
 | tvOS 1.0.66 | 1 Dec 09:18 GMT | 1 |
 | Android dev 1.0.482 | 1 Dec 14:57 GMT | 1 |
-| Android dev 1.0.483 | 2 Dec 06:26 GMT | 1 |
 
 ## Last 7 days
 
@@ -78,12 +78,12 @@ Updated 2 Dec 07:32 GMT, every hour. Counts are GitHub's downloads of each relea
 | tvOS 1.0.69 | 1 Dec 16:57 GMT | 2 |
 | tvOS 1.0.70 | 1 Dec 19:27 GMT | 2* |
 | tvOS 1.0.73 | 2 Dec 05:00 GMT | 2 |
+| Android dev 1.0.483 | 2 Dec 06:26 GMT | 2 |
 | tvOS 1.0.49 | 22 Nov 19:33 GMT | 1 |
 | Android dev 1.0.475 | 25 Nov 17:39 GMT | 1 |
 | Android dev 1.0.480 | 27 Nov 12:34 GMT | 1 |
 | tvOS 1.0.66 | 1 Dec 09:18 GMT | 1 |
 | Android dev 1.0.482 | 1 Dec 14:57 GMT | 1 |
-| Android dev 1.0.483 | 2 Dec 06:26 GMT | 1 |
 
 ## Every build
 
@@ -93,7 +93,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.100 | 2 Dec 05:00 GMT | 3h (now) | 3 | – | 3 |
+| 1.0.100 | 2 Dec 05:00 GMT | 4h (now) | 3 | – | 3 |
 | 1.0.98 | 1 Dec 20:16 GMT | 9h | 4 | – | 4 |
 | 1.0.97 | 1 Dec 19:27 GMT | 48m | 3* | – | 3 |
 | 1.0.96 | 1 Dec 16:57 GMT | 3h | 3 | – | 3 |
@@ -109,7 +109,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 | 1.0.85 | 26 Nov 11:45 GMT | 1h | 3 | 0.9 | 5 |
 | 1.0.84 | 26 Nov 06:45 GMT | 5h | 2 | 0.7 | 4 |
 | 1.0.83 | 26 Nov 05:34 GMT | 1h | 2 | 0.5 | 3 |
-| 1.0.81 | 26 Nov 04:24 GMT | 1h | 3 | 0.7 | 4 |
+| 1.0.81 | 26 Nov 04:24 GMT | 1h | 3 | 0.6 | 4 |
 | 1.0.80 | 25 Nov 18:59 GMT | 9h | 5 | 0.8 | 5 |
 | 1.0.76 | 22 Nov 19:33 GMT | 3d | 13 | 1.4 | 13 |
 | 1.0.74 | 22 Nov 17:44 GMT | 2h | 3 | 0.3 | 3 |
@@ -168,7 +168,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.73 | 2 Dec 05:00 GMT | 3h (now) | 2 | – | 2 |
+| 1.0.73 | 2 Dec 05:00 GMT | 4h (now) | 2 | – | 2 |
 | 1.0.71 | 1 Dec 20:15 GMT | 9h | 3 | – | 3 |
 | 1.0.70 | 1 Dec 19:27 GMT | 47m | 2* | – | 2 |
 | 1.0.69 | 1 Dec 16:57 GMT | 3h | 2 | – | 2 |
@@ -235,7 +235,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 |---|---|---|--:|--:|--:|
 | 1.0.481 | 27 Nov 15:31 GMT | 5d (now) | 16 | 3.4 | 16 |
 | 1.0.477 | 26 Nov 11:33 GMT | 28h | 4 | 0.7 | 4 |
-| 1.0.476 | 26 Nov 04:45 GMT | 7h | 4 | 0.7 | 4 |
+| 1.0.476 | 26 Nov 04:45 GMT | 7h | 4 | 0.6 | 4 |
 | 1.0.473 | 21 Nov 09:26 GMT | 5d | 7 | 0.6 | 7 |
 | 1.0.472 | 20 Nov 07:00 GMT | 26h | 5 | 0.4 | 5 |
 | 1.0.471 | 19 Nov 19:11 GMT | 12h | 6 | 0.5 | 6 |
@@ -254,7 +254,7 @@ Plus 9 through that link before the stats began, which can't be put against a bu
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.483 | 2 Dec 06:26 GMT | 1h (now) | 1 | – | 1 |
+| 1.0.483 | 2 Dec 06:26 GMT | 2h (now) | 2 | – | 2 |
 | 1.0.482 | 1 Dec 14:57 GMT | 15h | 1 | – | 1 |
 | 1.0.480 | 27 Nov 12:34 GMT | 4d | 1 | 0.2 | 1 |
 | 1.0.479 | 26 Nov 18:14 GMT | 18h | 2 | 0.4 | 2 |
