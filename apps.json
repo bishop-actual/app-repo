@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 05:00 GMT · Weavr on Apple TV",
+      "subtitle": "2 Dec 16:25 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.74",
+          "buildVersion": "74",
+          "date": "2026-12-02T16:25:33Z",
+          "localizedDescription": "Radio: a station's picture off screen no longer holds its sound\n\nOn the Radio page a station plays as sound, its picture shown only once\nit's playing. ThreadPlayer's picture layer, never on screen, stopped\ntaking pictures after its first few, and the picture side waited on it\nfor ever, holding the sound behind it: every station ran out its 15\nseconds (TV channels, on screen, were fine). For a radio station a\npicture the layer won't take is let go now: the sound plays, and a music\nchannel's picture joins once the Radio page shows it.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build74/weavr-appletv-1.0-build74.ipa",
+          "size": 31611713,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.73",
           "buildVersion": "73",
@@ -292,15 +301,6 @@
           "localizedDescription": "Sport tiles near-square, as every tile in the app\n\nThe game cards' corners as the posters' (16 to the tiles' 3), and their\nLIVE and channel badges shaped as a poster's badges.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build58/weavr-appletv-1.0-build58.ipa",
           "size": 31447018,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.57",
-          "buildVersion": "57",
-          "date": "2026-11-26T06:46:02Z",
-          "localizedDescription": "Silo collections: every group back; only a true double (same id and name) kept once\n\nKept once on its id alone, the libraries' collections could all be taken\nfor your own when Silo's list of yours carries them too: filed under one\nlibrary's name (Movies) and asked for as yours. Now only one listed in\nboth with the same id and name is kept once — the library's, read as a\nlibrary's (one of your own then asked for as yours), in the group your\nlist files it in where that's one of Silo's. Shelf folders pointed at your\nown copy are pointed back at the collection as Silo lists it. The log\nsays each group and how many.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build57/weavr-appletv-1.0-build57.ipa",
-          "size": 31442266,
           "minOSVersion": "18.0"
         }
       ]
