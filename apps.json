@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "1 Dec 20:16 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "2 Dec 05:00 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.100",
+          "buildVersion": "100",
+          "date": "2026-12-02T05:00:29Z",
+          "localizedDescription": "Build fix: the film bar drawn in small typed pieces\n\nBuilds 99 and 72 stopped at PlaybackBar.swift: one expression the\ncompiler couldn't type-check in time. The bar is now drawn by a track,\na handle and two helpers for the sections and cuts, each typed.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build100/weavr-ios-1.0-build100.ipa",
+          "size": 33426254,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.98",
           "buildVersion": "98",
@@ -144,15 +153,6 @@
           "localizedDescription": "Silo collections: every group back; only a true double (same id and name) kept once\n\nKept once on its id alone, the libraries' collections could all be taken\nfor your own when Silo's list of yours carries them too: filed under one\nlibrary's name (Movies) and asked for as yours. Now only one listed in\nboth with the same id and name is kept once — the library's, read as a\nlibrary's (one of your own then asked for as yours), in the group your\nlist files it in where that's one of Silo's. Shelf folders pointed at your\nown copy are pointed back at the collection as Silo lists it. The log\nsays each group and how many.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build84/weavr-ios-1.0-build84.ipa",
           "size": 32276464,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.83",
-          "buildVersion": "83",
-          "date": "2026-11-26T05:34:34Z",
-          "localizedDescription": "ThreadPlayer: the opened line's name no longer clashes with the demuxer it opened",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build83/weavr-ios-1.0-build83.ipa",
-          "size": 32275167,
           "minOSVersion": "18.0"
         }
       ]
