@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 20:57 GMT · Weavr on Apple TV",
+      "subtitle": "2 Dec 22:07 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.81",
+          "buildVersion": "81",
+          "date": "2026-12-02T22:07:01Z",
+          "localizedDescription": "Player: upright on a phone the controls fit the screen (no blown-up picture, times in view); skip and other buttons pressable across their whole area",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build81/weavr-appletv-1.0-build81.ipa",
+          "size": 31635489,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.80",
           "buildVersion": "80",
@@ -292,15 +301,6 @@
           "localizedDescription": "Sport: followed teams read from their own schedules; the page opens at once\n\n- A team followed asked for every league of its sport, every day of the\n  week: a football club was 14 competitions x 9 days, over a hundred\n  requests, and the page waited on all of them. Each team's games now\n  come from ESPN's schedule for it: a football club's in every\n  competition at once (league, cups, Europe) in two requests, another\n  sport's season in one\n- A team ESPN keeps no schedule for (rugby, a team from TheSportsDB): the\n  competition it was ticked from, not the whole sport\n- A team's game today also reads that competition's scoreboard for\n  today, for the live score and clock\n- The Sport page keeps what it last read and shows it at once on opening,\n  read afresh behind it, as Home's row does\n- Leagues ticked whole are asked as before; a game found both ways shows\n  once",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build65/weavr-appletv-1.0-build65.ipa",
           "size": 31554367,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.64",
-          "buildVersion": "64",
-          "date": "2026-11-27T12:21:36Z",
-          "localizedDescription": "Library sync: its counts named LibrarySyncCount\n\nLibraryMerge was already the name of the source-merging job, so the\nbuild couldn't tell the two apart.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build64/weavr-appletv-1.0-build64.ipa",
-          "size": 31529983,
           "minOSVersion": "18.0"
         }
       ]
