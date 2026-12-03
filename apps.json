@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "3 Dec 10:29 GMT · Weavr on Apple TV",
+      "subtitle": "3 Dec 19:06 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.84",
+          "buildVersion": "84",
+          "date": "2026-12-03T19:06:08Z",
+          "localizedDescription": "Tendr: green up, red down; a grouped category stays in its group\n\n- Swipe to the top shows green, to the bottom red (phone app and web page)\n- A category named in a group (\"24/7 > Action\") goes to the top or bottom of\n  its group within its folder; nudging a place at a time still moves it out\n- Worked out from the TV's guide order on the phone (Android TV too); the\n  Apple TV checks it again from its own order",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build84/weavr-appletv-1.0-build84.ipa",
+          "size": 31709735,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.83",
           "buildVersion": "83",
@@ -292,15 +301,6 @@
           "localizedDescription": "WeavrLink widget: pick the TV from the app's list\n\n- The app gives the widget every TV paired in WeavrLink (name, code and\n  address), the one it's connected to first, and updates it as TVs are\n  paired, renamed or move.\n- Edit Widget lists them as \"TV\", each with its code and address under;\n  a widget just added starts on the TV the app's connected to. Picked by\n  its code, so it's still found when the TV's address changes.\n- \"Another TV's code\" and its address stay, for a TV not paired in the\n  app; filled in, they're used instead of the pick.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build68/weavr-appletv-1.0-build68.ipa",
           "size": 31602109,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.67",
-          "buildVersion": "67",
-          "date": "2026-12-01T14:52:14Z",
-          "localizedDescription": "Loading's ticks true to what's loading; one film where two had one name and year\n\n- A part ticked stayed ticked whatever came after: Silo's series, read\n  after the other sources', showed Series done at 22,800 of 40,376 still\n  loading. A part that runs on for more than two seconds now loses its\n  tick (a spinner again) till it's through; a moment's blip doesn't\n- With nothing running, the line above says Updating, not the same line\n  as the one under it\n- The same film from two sources showed twice (\"Fuze\" 2026) where the\n  sources gave it different TMDB ids: one's a lookup that landed on\n  another film of that name. The same name in the same year is one film\n  now, its sources together, as on the TV; years apart, they stay two",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build67/weavr-appletv-1.0-build67.ipa",
-          "size": 31585238,
           "minOSVersion": "18.0"
         }
       ]
