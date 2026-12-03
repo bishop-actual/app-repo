@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "2 Dec 22:07 GMT · Weavr on Apple TV",
+      "subtitle": "3 Dec 04:28 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.82",
+          "buildVersion": "82",
+          "date": "2026-12-03T04:28:49Z",
+          "localizedDescription": "WeavrLink: the More menu on its own, so it no longer flashes as the TV's updates come in",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build82/weavr-appletv-1.0-build82.ipa",
+          "size": 31647541,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.81",
           "buildVersion": "81",
@@ -292,15 +301,6 @@
           "localizedDescription": "WeavrLink widget: the TV on the Home Screen, small, medium and large\n\n- Small: how the stream's doing — the TV and whether it's playing (a\n  green, amber or red dot), what's on, its picture (4K, 1080p…) and frame\n  rate, the bitrate, the sound, and the TV's buffer\n- Medium: what's on too — its picture, title and line under it, the\n  stream in a line, how far in (or LIVE), and play or pause\n- Large: the controls as well — back 10s, stop, play or pause, on 10s and\n  the next source; for a channel the one before and after, stop and\n  refresh. A tap's sent to the TV as the remote sends it, then the widget\n  looks again\n- Tapping the widget opens WeavrLink\n- The TV's asked itself, over the home network, every couple of minutes\n  while something's on (iOS decides), and whenever what's on changes in\n  the app. Not answering: what it was last seen playing\n- The TV paired in Weavr is left for the widget in the app group, with\n  the app's colours. Where the signing doesn't share the group, the\n  widget's own settings (hold it, Edit Widget) take the TV's address and\n  code: WeavrLink's ... menu, Home Screen widget, shows and copies them\n- The build writes the app group into the app and the widget (signed ad\n  hoc) for a signer that keeps it; it never fails the build",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build66/weavr-appletv-1.0-build66.ipa",
           "size": 31581925,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.65",
-          "buildVersion": "65",
-          "date": "2026-11-27T15:06:18Z",
-          "localizedDescription": "Sport: followed teams read from their own schedules; the page opens at once\n\n- A team followed asked for every league of its sport, every day of the\n  week: a football club was 14 competitions x 9 days, over a hundred\n  requests, and the page waited on all of them. Each team's games now\n  come from ESPN's schedule for it: a football club's in every\n  competition at once (league, cups, Europe) in two requests, another\n  sport's season in one\n- A team ESPN keeps no schedule for (rugby, a team from TheSportsDB): the\n  competition it was ticked from, not the whole sport\n- A team's game today also reads that competition's scoreboard for\n  today, for the live score and clock\n- The Sport page keeps what it last read and shows it at once on opening,\n  read afresh behind it, as Home's row does\n- Leagues ticked whole are asked as before; a game found both ways shows\n  once",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build65/weavr-appletv-1.0-build65.ipa",
-          "size": 31554367,
           "minOSVersion": "18.0"
         }
       ]
