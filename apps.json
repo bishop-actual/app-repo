@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "3 Dec 19:05 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "3 Dec 19:55 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.112",
+          "buildVersion": "112",
+          "date": "2026-12-03T19:55:41Z",
+          "localizedDescription": "iPhone and iPad: a source's Live TV categories put in order, with Tendr\n\n- Settings > Sources > Live TV categories edits the phone's own categories\n  as WeavrLink edits the TV's: each category and folder has a menu (tap\n  ••• or press and hold) to lock or unlock, move up or down, move a\n  category to another folder, and rename or merge a folder\n- Moving up or down keeps a bar at the bottom with up and down for the\n  same one, to take it several places without opening the menu again\n- Tendr: swipe a category or folder left to send it to the top, right to\n  the bottom, in green and red as on WeavrLink. A category stays in its\n  folder, and in its group (\"24/7 > Action\" among the other 24/7 ones)\n- A folder's switch in its header shows or hides everything in it\n- A category switched off says to switch it on to move it, rather than\n  \"Already at the top\"",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build112/weavr-ios-1.0-build112.ipa",
+          "size": 33630157,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.111",
           "buildVersion": "111",
@@ -144,15 +153,6 @@
           "localizedDescription": "WeavrLink widget: pick the TV from the app's list\n\n- The app gives the widget every TV paired in WeavrLink (name, code and\n  address), the one it's connected to first, and updates it as TVs are\n  paired, renamed or move.\n- Edit Widget lists them as \"TV\", each with its code and address under;\n  a widget just added starts on the TV the app's connected to. Picked by\n  its code, so it's still found when the TV's address changes.\n- \"Another TV's code\" and its address stay, for a TV not paired in the\n  app; filled in, they're used instead of the pick.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build95/weavr-ios-1.0-build95.ipa",
           "size": 35233894,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.94",
-          "buildVersion": "94",
-          "date": "2026-12-01T14:52:56Z",
-          "localizedDescription": "Loading's ticks true to what's loading; one film where two had one name and year\n\n- A part ticked stayed ticked whatever came after: Silo's series, read\n  after the other sources', showed Series done at 22,800 of 40,376 still\n  loading. A part that runs on for more than two seconds now loses its\n  tick (a spinner again) till it's through; a moment's blip doesn't\n- With nothing running, the line above says Updating, not the same line\n  as the one under it\n- The same film from two sources showed twice (\"Fuze\" 2026) where the\n  sources gave it different TMDB ids: one's a lookup that landed on\n  another film of that name. The same name in the same year is one film\n  now, its sources together, as on the TV; years apart, they stay two",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build94/weavr-ios-1.0-build94.ipa",
-          "size": 35178528,
           "minOSVersion": "18.0"
         }
       ]
