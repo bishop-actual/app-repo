@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "3 Dec 19:06 GMT · Weavr on Apple TV",
+      "subtitle": "3 Dec 19:55 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.85",
+          "buildVersion": "85",
+          "date": "2026-12-03T19:55:08Z",
+          "localizedDescription": "iPhone and iPad: a source's Live TV categories put in order, with Tendr\n\n- Settings > Sources > Live TV categories edits the phone's own categories\n  as WeavrLink edits the TV's: each category and folder has a menu (tap\n  ••• or press and hold) to lock or unlock, move up or down, move a\n  category to another folder, and rename or merge a folder\n- Moving up or down keeps a bar at the bottom with up and down for the\n  same one, to take it several places without opening the menu again\n- Tendr: swipe a category or folder left to send it to the top, right to\n  the bottom, in green and red as on WeavrLink. A category stays in its\n  folder, and in its group (\"24/7 > Action\" among the other 24/7 ones)\n- A folder's switch in its header shows or hides everything in it\n- A category switched off says to switch it on to move it, rather than\n  \"Already at the top\"",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build85/weavr-appletv-1.0-build85.ipa",
+          "size": 31717084,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.84",
           "buildVersion": "84",
@@ -292,15 +301,6 @@
           "localizedDescription": "WeavrLink widget: TVs found on the Wi-Fi to pick; the signing shown in the app\n\n- Edit Widget's TV list closed at once: nothing to list (the app's TVs\n  didn't reach the widget). Failing those, it now lists the Weavr TVs\n  answering on the Wi-Fi as weavr.local, by their names, and a widget just\n  added starts on the first.\n- WeavrLink › ••• › Home Screen widget says how the widget and the app\n  were signed (app group, shared keychain, profile), read from the app's\n  own bundle — what decides whether the widget can see the paired TV, or\n  start — with \"Copy widget details\" for the full report.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build69/weavr-appletv-1.0-build69.ipa",
           "size": 31594215,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.68",
-          "buildVersion": "68",
-          "date": "2026-12-01T15:50:28Z",
-          "localizedDescription": "WeavrLink widget: pick the TV from the app's list\n\n- The app gives the widget every TV paired in WeavrLink (name, code and\n  address), the one it's connected to first, and updates it as TVs are\n  paired, renamed or move.\n- Edit Widget lists them as \"TV\", each with its code and address under;\n  a widget just added starts on the TV the app's connected to. Picked by\n  its code, so it's still found when the TV's address changes.\n- \"Another TV's code\" and its address stay, for a TV not paired in the\n  app; filled in, they're used instead of the pick.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build68/weavr-appletv-1.0-build68.ipa",
-          "size": 31602109,
           "minOSVersion": "18.0"
         }
       ]
