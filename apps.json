@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "3 Dec 19:55 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "8 Dec 09:24 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.113",
+          "buildVersion": "113",
+          "date": "2026-12-08T09:24:04Z",
+          "localizedDescription": "App icon picker: symbol or text, plain or pattern\n\nSettings › Appearance › App icon offers four icons, from the new artwork:\nsymbol plain, symbol pattern, text plain and text pattern. Symbol plain\nis the standard icon on iPhone and iPad, text plain on Apple TV (its\nlayered icon and App Store icon now the wordmark); the other three are\nalternate icons on each. On Apple TV each is a layered stack, the mark\nin front of the background and pattern.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build113/weavr-ios-1.0-build113.ipa",
+          "size": 34273958,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.112",
           "buildVersion": "112",
@@ -144,15 +153,6 @@
           "localizedDescription": "WeavrLink widget: TVs found on the Wi-Fi to pick; the signing shown in the app\n\n- Edit Widget's TV list closed at once: nothing to list (the app's TVs\n  didn't reach the widget). Failing those, it now lists the Weavr TVs\n  answering on the Wi-Fi as weavr.local, by their names, and a widget just\n  added starts on the first.\n- WeavrLink › ••• › Home Screen widget says how the widget and the app\n  were signed (app group, shared keychain, profile), read from the app's\n  own bundle — what decides whether the widget can see the paired TV, or\n  start — with \"Copy widget details\" for the full report.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build96/weavr-ios-1.0-build96.ipa",
           "size": 33386235,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.95",
-          "buildVersion": "95",
-          "date": "2026-12-01T15:50:54Z",
-          "localizedDescription": "WeavrLink widget: pick the TV from the app's list\n\n- The app gives the widget every TV paired in WeavrLink (name, code and\n  address), the one it's connected to first, and updates it as TVs are\n  paired, renamed or move.\n- Edit Widget lists them as \"TV\", each with its code and address under;\n  a widget just added starts on the TV the app's connected to. Picked by\n  its code, so it's still found when the TV's address changes.\n- \"Another TV's code\" and its address stay, for a TV not paired in the\n  app; filled in, they're used instead of the pick.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build95/weavr-ios-1.0-build95.ipa",
-          "size": 35233894,
           "minOSVersion": "18.0"
         }
       ]
