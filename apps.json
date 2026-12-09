@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "8 Dec 09:24 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "9 Dec 05:30 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.115",
+          "buildVersion": "115",
+          "date": "2026-12-09T05:30:24Z",
+          "localizedDescription": "Fix the build: two types named PlaylistShare\n\nThe playlist download share (N-P1) was an actor named PlaylistShare, the\nsame name as the merge's PlaylistShare struct, so WeavrKit didn't compile.\nThe actor is now PlaylistDownloads, in a file of that name.\n\nAlso, found reading the app code the failed build never reached:\n- AppModel and RootView import Accessibility for AccessibilityNotification\n- The toast's time on screen is a let, not a var a Task captures\n- The source editor's commit() no longer declares locals with the same\n  names as the properties they copy",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build115/weavr-ios-1.0-build115.ipa",
+          "size": 34386934,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.113",
           "buildVersion": "113",
@@ -144,15 +153,6 @@
           "localizedDescription": "Xtream films: asked for as the TV asks, and given the TV's time to start\n\n- A source left on its default user agent sent \"Weavr/1.0 (Apple)\";\n  the TV's This box sends an Android TV box's. A provider that doesn't\n  know an agent can leave its stream unanswered (\"nothing came in 14s\" on\n  ThreadPlayer, then VLC). Streams now go as the TV box (the TV's own\n  default), named \"TV box (as the TV)\"; \"Weavr on Apple\" keeps the old\n  one for a provider that wants it.\n- A film or episode gets half a minute to start, as on the TV, before the\n  next way's tried: it was given up on at 14 seconds and opened again on\n  VLC, a second connection a one-stream account can refuse. Channels keep\n  their limit. Each opening gets the start limit (the watchdog's new\n  startupThreshold), playback the usual one.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build97/weavr-ios-1.0-build97.ipa",
           "size": 33392941,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.96",
-          "buildVersion": "96",
-          "date": "2026-12-01T16:57:40Z",
-          "localizedDescription": "WeavrLink widget: TVs found on the Wi-Fi to pick; the signing shown in the app\n\n- Edit Widget's TV list closed at once: nothing to list (the app's TVs\n  didn't reach the widget). Failing those, it now lists the Weavr TVs\n  answering on the Wi-Fi as weavr.local, by their names, and a widget just\n  added starts on the first.\n- WeavrLink › ••• › Home Screen widget says how the widget and the app\n  were signed (app group, shared keychain, profile), read from the app's\n  own bundle — what decides whether the widget can see the paired TV, or\n  start — with \"Copy widget details\" for the full report.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build96/weavr-ios-1.0-build96.ipa",
-          "size": 33386235,
           "minOSVersion": "18.0"
         }
       ]
