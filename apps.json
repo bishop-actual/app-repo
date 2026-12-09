@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "8 Dec 09:23 GMT · Weavr on Apple TV",
+      "subtitle": "9 Dec 05:29 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.88",
+          "buildVersion": "88",
+          "date": "2026-12-09T05:29:56Z",
+          "localizedDescription": "Fix the build: two types named PlaylistShare\n\nThe playlist download share (N-P1) was an actor named PlaylistShare, the\nsame name as the merge's PlaylistShare struct, so WeavrKit didn't compile.\nThe actor is now PlaylistDownloads, in a file of that name.\n\nAlso, found reading the app code the failed build never reached:\n- AppModel and RootView import Accessibility for AccessibilityNotification\n- The toast's time on screen is a let, not a var a Task captures\n- The source editor's commit() no longer declares locals with the same\n  names as the properties they copy",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build88/weavr-appletv-1.0-build88.ipa",
+          "size": 32078164,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.86",
           "buildVersion": "86",
@@ -292,15 +301,6 @@
           "localizedDescription": "Everything on ThreadPlayer: Silo, server conversions, the Grid, radio, books\n\nWith ThreadPlayer chosen (the default), what still went elsewhere now\nplays on it too:\n- Silo: whatever it sends (the original, a copy, a conversion), its\n  sign-in sent by ThreadPlayer; no VLC through the relay behind it (a\n  copy that won't play goes on to the next copy). In the Grid as well.\n- A server's conversion (Allow server transcoding): on ThreadPlayer, not\n  Apple's player.\n- Radio and audiobooks (LibriVox, Silo, Audiobookshelf, downloaded): on\n  ThreadPlayer, a station played as live.\nAirPlay still goes out through Apple's player, ThreadPlayer repackaging\nfor it: the only way to send a picture to an AirPlay screen.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build71/weavr-appletv-1.0-build71.ipa",
           "size": 31603283,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.70",
-          "buildVersion": "70",
-          "date": "2026-12-01T19:28:00Z",
-          "localizedDescription": "Xtream films: asked for as the TV asks, and given the TV's time to start\n\n- A source left on its default user agent sent \"Weavr/1.0 (Apple)\";\n  the TV's This box sends an Android TV box's. A provider that doesn't\n  know an agent can leave its stream unanswered (\"nothing came in 14s\" on\n  ThreadPlayer, then VLC). Streams now go as the TV box (the TV's own\n  default), named \"TV box (as the TV)\"; \"Weavr on Apple\" keeps the old\n  one for a provider that wants it.\n- A film or episode gets half a minute to start, as on the TV, before the\n  next way's tried: it was given up on at 14 seconds and opened again on\n  VLC, a second connection a one-stream account can refuse. Channels keep\n  their limit. Each opening gets the start limit (the watchdog's new\n  startupThreshold), playback the usual one.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build70/weavr-appletv-1.0-build70.ipa",
-          "size": 31595400,
           "minOSVersion": "18.0"
         }
       ]
