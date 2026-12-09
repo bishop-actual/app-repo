@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "9 Dec 15:03 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "9 Dec 19:26 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.118",
+          "buildVersion": "118",
+          "date": "2026-12-09T19:26:15Z",
+          "localizedDescription": "Widget shows what the app has of its TV, at once\n\n- While Weavr's connected to the widget's TV, the widget is drawn from\n  what the app has of it straight away, nothing asked of the network:\n  the same as the app shows, with its controls.\n- While iOS waits on the widget, it shows the app's TV (what's on, or\n  what was last on) rather than \"Looking for your TV\".\n- Asking the TV itself is kept for when the app isn't connected to it.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build118/weavr-ios-1.0-build118.ipa",
+          "size": 34511395,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.117",
           "buildVersion": "117",
@@ -144,15 +153,6 @@
           "localizedDescription": "Radio: a station's picture off screen no longer holds its sound\n\nOn the Radio page a station plays as sound, its picture shown only once\nit's playing. ThreadPlayer's picture layer, never on screen, stopped\ntaking pictures after its first few, and the picture side waited on it\nfor ever, holding the sound behind it: every station ran out its 15\nseconds (TV channels, on screen, were fine). For a radio station a\npicture the layer won't take is let go now: the sound plays, and a music\nchannel's picture joins once the Radio page shows it.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build101/weavr-ios-1.0-build101.ipa",
           "size": 33426390,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.100",
-          "buildVersion": "100",
-          "date": "2026-12-02T05:00:29Z",
-          "localizedDescription": "Build fix: the film bar drawn in small typed pieces\n\nBuilds 99 and 72 stopped at PlaybackBar.swift: one expression the\ncompiler couldn't type-check in time. The bar is now drawn by a track,\na handle and two helpers for the sections and cuts, each typed.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build100/weavr-ios-1.0-build100.ipa",
-          "size": 33426254,
           "minOSVersion": "18.0"
         }
       ]
