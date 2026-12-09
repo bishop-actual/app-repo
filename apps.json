@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "9 Dec 05:29 GMT · Weavr on Apple TV",
+      "subtitle": "9 Dec 15:03 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.89",
+          "buildVersion": "89",
+          "date": "2026-12-09T15:03:01Z",
+          "localizedDescription": "Refresh finds what's added and removed instead of reading whole\n\n- Silo and Plex: when a server's count doesn't add up, what's gone is\n  found by asking how many it added in stretches of time, halving the\n  stretch that's short down to a small list (as the TV app's SiloIndex).\n  Each title that looks gone is asked after before it's taken out; one\n  whose added time moved is kept, with its new time.\n- Jellyfin and Emby: the server's list of ids alone, set against the\n  stored rows; the new ones fetched by id.\n- Whole reads keep when each title was added; a Plex whole read now\n  keeps the server's count too, so the next look needn't read it again.\n- The library file takes only the differences of a read: rows gone,\n  new or changed, each recorded (Xtream lists included).\n- Only the titles those rows touch are merged again, swapped in place;\n  the whole library is merged when that can't be told row by row.\n- Anything that can't be told exactly falls back to a whole read, and\n  every source is still read whole once a week.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build89/weavr-appletv-1.0-build89.ipa",
+          "size": 32190642,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.88",
           "buildVersion": "88",
@@ -292,15 +301,6 @@
           "localizedDescription": "Build fix: the film bar drawn in small typed pieces\n\nBuilds 99 and 72 stopped at PlaybackBar.swift: one expression the\ncompiler couldn't type-check in time. The bar is now drawn by a track,\na handle and two helpers for the sections and cuts, each typed.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build73/weavr-appletv-1.0-build73.ipa",
           "size": 31611611,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.71",
-          "buildVersion": "71",
-          "date": "2026-12-01T20:15:57Z",
-          "localizedDescription": "Everything on ThreadPlayer: Silo, server conversions, the Grid, radio, books\n\nWith ThreadPlayer chosen (the default), what still went elsewhere now\nplays on it too:\n- Silo: whatever it sends (the original, a copy, a conversion), its\n  sign-in sent by ThreadPlayer; no VLC through the relay behind it (a\n  copy that won't play goes on to the next copy). In the Grid as well.\n- A server's conversion (Allow server transcoding): on ThreadPlayer, not\n  Apple's player.\n- Radio and audiobooks (LibriVox, Silo, Audiobookshelf, downloaded): on\n  ThreadPlayer, a station played as live.\nAirPlay still goes out through Apple's player, ThreadPlayer repackaging\nfor it: the only way to send a picture to an AirPlay screen.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build71/weavr-appletv-1.0-build71.ipa",
-          "size": 31603283,
           "minOSVersion": "18.0"
         }
       ]
