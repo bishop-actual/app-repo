@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "9 Dec 05:30 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "9 Dec 13:09 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.116",
+          "buildVersion": "116",
+          "date": "2026-12-09T13:09:34Z",
+          "localizedDescription": "Open Duo rotate button: judged by the screen's shape, held once settled\n\n- Upright now means taller than wide, read from the window, not from the\n  name iOS gives the way round (a big folding screen may call wide\n  upright, which left the button thinking it had already turned)\n- The button turns the other way from whatever it faces now; where iOS\n  won't, the player turns itself either way, not only upright\n- The player opens on the open Duo as it is, its upright button state\n  read from the screen\n- The open Duo's pages are held once the window settles after unfolding\n  (not held to the folded screen's way mid-unfold); folding lets go\n- The Log line says the screen's size and which way iOS said it faced",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build116/weavr-ios-1.0-build116.ipa",
+          "size": 34392915,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.115",
           "buildVersion": "115",
@@ -144,15 +153,6 @@
           "localizedDescription": "Everything on ThreadPlayer: Silo, server conversions, the Grid, radio, books\n\nWith ThreadPlayer chosen (the default), what still went elsewhere now\nplays on it too:\n- Silo: whatever it sends (the original, a copy, a conversion), its\n  sign-in sent by ThreadPlayer; no VLC through the relay behind it (a\n  copy that won't play goes on to the next copy). In the Grid as well.\n- A server's conversion (Allow server transcoding): on ThreadPlayer, not\n  Apple's player.\n- Radio and audiobooks (LibriVox, Silo, Audiobookshelf, downloaded): on\n  ThreadPlayer, a station played as live.\nAirPlay still goes out through Apple's player, ThreadPlayer repackaging\nfor it: the only way to send a picture to an AirPlay screen.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build98/weavr-ios-1.0-build98.ipa",
           "size": 33400665,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.97",
-          "buildVersion": "97",
-          "date": "2026-12-01T19:28:12Z",
-          "localizedDescription": "Xtream films: asked for as the TV asks, and given the TV's time to start\n\n- A source left on its default user agent sent \"Weavr/1.0 (Apple)\";\n  the TV's This box sends an Android TV box's. A provider that doesn't\n  know an agent can leave its stream unanswered (\"nothing came in 14s\" on\n  ThreadPlayer, then VLC). Streams now go as the TV box (the TV's own\n  default), named \"TV box (as the TV)\"; \"Weavr on Apple\" keeps the old\n  one for a provider that wants it.\n- A film or episode gets half a minute to start, as on the TV, before the\n  next way's tried: it was given up on at 14 seconds and opened again on\n  VLC, a second connection a one-stream account can refuse. Channels keep\n  their limit. Each opening gets the start limit (the watchdog's new\n  startupThreshold), playback the usual one.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build97/weavr-ios-1.0-build97.ipa",
-          "size": 33392941,
           "minOSVersion": "18.0"
         }
       ]
