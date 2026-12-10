@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "9 Dec 19:26 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "10 Dec 01:34 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.120",
+          "buildVersion": "120",
+          "date": "2026-12-10T01:34:56Z",
+          "localizedDescription": "Icon list built by icons(for:), not set(), which Swift took for a setter",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build120/weavr-ios-1.0-build120.ipa",
+          "size": 44394532,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.118",
           "buildVersion": "118",
@@ -144,15 +153,6 @@
           "localizedDescription": "Player: its own slim volume level, not the system's in the Dynamic Island\n\nThe volume buttons during playback brought up iOS's indicator in the\nDynamic Island, over the picture. A system volume control is kept in the\nplayer, invisible and out of the way — which tells iOS the app shows the\nvolume itself — and the player shows its own slim level at the left for\na moment and a half each time the volume changes.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build103/weavr-ios-1.0-build103.ipa",
           "size": 33439200,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.101",
-          "buildVersion": "101",
-          "date": "2026-12-02T16:25:55Z",
-          "localizedDescription": "Radio: a station's picture off screen no longer holds its sound\n\nOn the Radio page a station plays as sound, its picture shown only once\nit's playing. ThreadPlayer's picture layer, never on screen, stopped\ntaking pictures after its first few, and the picture side waited on it\nfor ever, holding the sound behind it: every station ran out its 15\nseconds (TV channels, on screen, were fine). For a radio station a\npicture the layer won't take is let go now: the sound plays, and a music\nchannel's picture joins once the Radio page shows it.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build101/weavr-ios-1.0-build101.ipa",
-          "size": 33426390,
           "minOSVersion": "18.0"
         }
       ]
