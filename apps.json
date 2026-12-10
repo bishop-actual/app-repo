@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "9 Dec 15:03 GMT · Weavr on Apple TV",
+      "subtitle": "10 Dec 01:35 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.91",
+          "buildVersion": "91",
+          "date": "2026-12-10T01:35:09Z",
+          "localizedDescription": "Icon list built by icons(for:), not set(), which Swift took for a setter",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build91/weavr-appletv-1.0-build91.ipa",
+          "size": 46915114,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.89",
           "buildVersion": "89",
@@ -292,15 +301,6 @@
           "localizedDescription": "Radio: a station's picture off screen no longer holds its sound\n\nOn the Radio page a station plays as sound, its picture shown only once\nit's playing. ThreadPlayer's picture layer, never on screen, stopped\ntaking pictures after its first few, and the picture side waited on it\nfor ever, holding the sound behind it: every station ran out its 15\nseconds (TV channels, on screen, were fine). For a radio station a\npicture the layer won't take is let go now: the sound plays, and a music\nchannel's picture joins once the Radio page shows it.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build74/weavr-appletv-1.0-build74.ipa",
           "size": 31611713,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.73",
-          "buildVersion": "73",
-          "date": "2026-12-02T05:00:13Z",
-          "localizedDescription": "Build fix: the film bar drawn in small typed pieces\n\nBuilds 99 and 72 stopped at PlaybackBar.swift: one expression the\ncompiler couldn't type-check in time. The bar is now drawn by a track,\na handle and two helpers for the sections and cuts, each typed.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build73/weavr-appletv-1.0-build73.ipa",
-          "size": 31611611,
           "minOSVersion": "18.0"
         }
       ]
