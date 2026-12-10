@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "10 Dec 01:35 GMT · Weavr on Apple TV",
+      "subtitle": "10 Dec 11:35 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.92",
+          "buildVersion": "92",
+          "date": "2026-12-10T11:35:41Z",
+          "localizedDescription": "Up next at the credits marker; skip badge on shows with marked intros\n\n- The next-episode card comes up as the credits start, where the show\n  has them marked, as Skip intro does on the intro (it waited for the\n  percentage set or the last 30 seconds)\n- Posters of shows whose intros are marked on IntroDB carry a skip badge\n  right of the sources, as on the TV: learnt from playing one, or asked\n  once its poster has been on screen a moment (two at a time, a \"no\"\n  asked again after a fortnight), kept on the device\n- IntroDB's answer tells \"nothing marked\" (404) from \"couldn't ask\"",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build92/weavr-appletv-1.0-build92.ipa",
+          "size": 46923438,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.91",
           "buildVersion": "91",
@@ -292,15 +301,6 @@
           "localizedDescription": "Settings › Playback: a back-up player behind ThreadPlayer, off unless asked\n\nWith everything on ThreadPlayer, a channel or station it can't start\n(the radio's, and some channels', like \"24\" on Space Station) has nothing\nbehind it — VLC used to play those unseen. \"Back-up player\" (with\nThreadPlayer chosen; off as set, everything on ThreadPlayer): on, what\nThreadPlayer can't start plays on VLC, or Apple's player for HLS, and\nthe Log says so — Silo's too. For while ThreadPlayer's live start is\nbeing put right; the Log now says where it stops.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build75/weavr-appletv-1.0-build75.ipa",
           "size": 31613454,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.74",
-          "buildVersion": "74",
-          "date": "2026-12-02T16:25:33Z",
-          "localizedDescription": "Radio: a station's picture off screen no longer holds its sound\n\nOn the Radio page a station plays as sound, its picture shown only once\nit's playing. ThreadPlayer's picture layer, never on screen, stopped\ntaking pictures after its first few, and the picture side waited on it\nfor ever, holding the sound behind it: every station ran out its 15\nseconds (TV channels, on screen, were fine). For a radio station a\npicture the layer won't take is let go now: the sound plays, and a music\nchannel's picture joins once the Radio page shows it.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build74/weavr-appletv-1.0-build74.ipa",
-          "size": 31611713,
           "minOSVersion": "18.0"
         }
       ]
