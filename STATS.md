@@ -1,24 +1,24 @@
 # Download stats
 
-Updated 11 Dec 06:35 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
+Updated 11 Dec 07:25 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
 
 ## Overview
 
 | Platform | Newest build | Published | Last 24h | Last 7 days | All time |
 |---|---|---|--:|--:|--:|
-| iOS | 1.0.121 | 10 Dec 11:36 GMT | 70 | 198 | 526 |
+| iOS | 1.0.121 | 10 Dec 11:36 GMT | 66 | 200 | 528 |
 | tvOS | 1.0.92 | 10 Dec 11:35 GMT | 3 | 19 | 214 |
 | Android | 1.0.498 | 10 Dec 18:31 GMT | 8 | 10 | 98 |
-| Android dev | 1.0.497 | 10 Dec 06:38 GMT | 5 | 10 | 22 |
+| Android dev | 1.0.497 | 10 Dec 06:38 GMT | 4 | 10 | 22 |
 
 ## Last 24 hours
 
 | Build | Published | Downloads |
 |---|---|--:|
-| iOS 1.0.121 | 10 Dec 11:36 GMT | 44 |
-| iOS 1.0.120 | 10 Dec 01:34 GMT | 25 |
-| Android dev 1.0.497 | 10 Dec 06:38 GMT | 5 |
+| iOS 1.0.121 | 10 Dec 11:36 GMT | 46 |
+| iOS 1.0.120 | 10 Dec 01:34 GMT | 19 |
 | Android 1.0.492 | 3 Dec 19:37 GMT | 4 |
+| Android dev 1.0.497 | 10 Dec 06:38 GMT | 4* |
 | Android 1.0.498 | 10 Dec 18:31 GMT | 4 |
 | tvOS 1.0.92 | 10 Dec 11:35 GMT | 3 |
 | iOS 1.0.32 | 17 Nov 14:08 GMT | 1 |
@@ -28,7 +28,7 @@ Updated 11 Dec 06:35 GMT, every hour. Counts are GitHub's downloads of each rele
 | Build | Published | Downloads |
 |---|---|--:|
 | iOS 1.0.120 | 10 Dec 01:34 GMT | 47 |
-| iOS 1.0.121 | 10 Dec 11:36 GMT | 44 |
+| iOS 1.0.121 | 10 Dec 11:36 GMT | 46 |
 | iOS 1.0.118 | 9 Dec 19:26 GMT | 25 |
 | iOS 1.0.115 | 9 Dec 05:30 GMT | 20 |
 | iOS 1.0.113 | 8 Dec 09:23 GMT | 18 |
@@ -37,7 +37,7 @@ Updated 11 Dec 06:35 GMT, every hour. Counts are GitHub's downloads of each rele
 | iOS 1.0.116 | 9 Dec 13:09 GMT | 11 |
 | Android 1.0.492 | 3 Dec 19:37 GMT | 6 |
 | tvOS 1.0.86 | 8 Dec 09:23 GMT | 5 |
-| Android dev 1.0.497 | 10 Dec 06:38 GMT | 5 |
+| Android dev 1.0.497 | 10 Dec 06:38 GMT | 5* |
 | Android 1.0.498 | 10 Dec 18:31 GMT | 4 |
 | tvOS 1.0.85 | 3 Dec 19:54 GMT | 3 |
 | tvOS 1.0.88 | 9 Dec 05:29 GMT | 3 |
@@ -61,12 +61,12 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.121 | 10 Dec 11:36 GMT | 19h (now) | 44 | – | 44 |
-| 1.0.120 | 10 Dec 01:34 GMT | 10h | 46 | 38.9 | 47 |
-| 1.0.118 | 9 Dec 19:26 GMT | 6h | 25 | 17.1 | 25 |
-| 1.0.117 | 9 Dec 15:03 GMT | 4h | 17 | 10.3 | 17 |
-| 1.0.116 | 9 Dec 13:09 GMT | 2h | 6 | 6.4 | 11 |
-| 1.0.115 | 9 Dec 05:30 GMT | 8h | 19 | 9.8 | 20 |
+| 1.0.121 | 10 Dec 11:36 GMT | 20h (now) | 46 | – | 46 |
+| 1.0.120 | 10 Dec 01:34 GMT | 10h | 46 | 37.8 | 47 |
+| 1.0.118 | 9 Dec 19:26 GMT | 6h | 25 | 16.7 | 25 |
+| 1.0.117 | 9 Dec 15:03 GMT | 4h | 17 | 10.1 | 17 |
+| 1.0.116 | 9 Dec 13:09 GMT | 2h | 6 | 6.2 | 11 |
+| 1.0.115 | 9 Dec 05:30 GMT | 8h | 19 | 9.6 | 20 |
 | 1.0.113 | 8 Dec 09:23 GMT | 20h | 18 | 6.2 | 18 |
 | 1.0.112 | 3 Dec 19:55 GMT | 5d | 17 | 2.3 | 17 |
 | 1.0.111 | 3 Dec 19:05 GMT | 49m | 2 | 0.5 | 4 |
@@ -79,7 +79,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 | 1.0.103 | 2 Dec 18:27 GMT | 1h | 1 | 0.4 | 3 |
 | 1.0.102 | 2 Dec 17:34 GMT | 53m | 0* | 0.1 | 1 |
 | 1.0.101 | 2 Dec 16:17 GMT | 1h | 2 | 0.3 | 3 |
-| 1.0.100 | 2 Dec 05:00 GMT | 11h | 5 | 0.6 | 5 |
+| 1.0.100 | 2 Dec 05:00 GMT | 11h | 5 | 0.5 | 5 |
 | 1.0.98 | 1 Dec 20:16 GMT | 9h | 4 | 0.4 | 4 |
 | 1.0.97 | 1 Dec 19:27 GMT | 48m | 3* | 0.3 | 3 |
 | 1.0.96 | 1 Dec 16:57 GMT | 3h | 3 | 0.3 | 3 |
@@ -154,10 +154,10 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.92 | 10 Dec 11:35 GMT | 19h (now) | 3 | – | 3 |
-| 1.0.91 | 10 Dec 01:34 GMT | 10h | 2 | 1.7 | 2 |
+| 1.0.92 | 10 Dec 11:35 GMT | 20h (now) | 3 | – | 3 |
+| 1.0.91 | 10 Dec 01:34 GMT | 10h | 2 | 1.6 | 2 |
 | 1.0.89 | 9 Dec 15:02 GMT | 11h | 3 | 1.8 | 3 |
-| 1.0.88 | 9 Dec 05:29 GMT | 10h | 3 | 1.5 | 3 |
+| 1.0.88 | 9 Dec 05:29 GMT | 10h | 3 | 1.4 | 3 |
 | 1.0.86 | 8 Dec 09:23 GMT | 20h | 5 | 1.7 | 5 |
 | 1.0.85 | 3 Dec 19:54 GMT | 5d | 6 | 0.8 | 6 |
 | 1.0.84 | 3 Dec 19:05 GMT | 49m | 1 | 0.3 | 2 |
@@ -235,7 +235,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.498 | 10 Dec 18:31 GMT | 12h (now) | 4 | – | 4 |
+| 1.0.498 | 10 Dec 18:31 GMT | 13h (now) | 4 | – | 4 |
 | 1.0.492 | 3 Dec 19:37 GMT | 7d | 9 | 1.2 | 9 |
 | 1.0.491 | 3 Dec 10:31 GMT | 9h | 2 | 0.3 | 2 |
 | 1.0.490 | 3 Dec 04:55 GMT | 6h | 4 | 0.5 | 4 |
@@ -264,9 +264,9 @@ Plus 9 through that link before the stats began, which can't be put against a bu
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.497 | 10 Dec 06:38 GMT | 24h (now) | 5 | – | 5 |
+| 1.0.497 | 10 Dec 06:38 GMT | 25h (now) | 5* | 4.8 | 5 |
 | 1.0.496 | 9 Dec 20:33 GMT | 10h | 1 | 0.7 | 1 |
-| 1.0.495 | 9 Dec 17:45 GMT | 3h | 1 | 0.7 | 1 |
+| 1.0.495 | 9 Dec 17:45 GMT | 3h | 1 | 0.6 | 1 |
 | 1.0.494 | 9 Dec 15:59 GMT | 2h | 2 | 1.2 | 2 |
 | 1.0.493 | 9 Dec 09:49 GMT | 6h | 1 | 0.5 | 1 |
 | 1.0.488 | 2 Dec 20:20 GMT | 7d | 1 | 0.1 | 1 |
