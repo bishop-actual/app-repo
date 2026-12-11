@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "11 Dec 07:42 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "11 Dec 15:46 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.124",
+          "buildVersion": "124",
+          "date": "2026-12-11T15:46:16Z",
+          "localizedDescription": "Fix the episode log's year clashing with the one below it",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build124/weavr-ios-1.0-build124.ipa",
+          "size": 44421989,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.122",
           "buildVersion": "122",
@@ -144,15 +153,6 @@
           "localizedDescription": "Radio: spinner on play while tuning in; Shazam's 'not allowed' said plainly and not asked again",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build107/weavr-ios-1.0-build107.ipa",
           "size": 33493731,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.106",
-          "buildVersion": "106",
-          "date": "2026-12-02T20:31:42Z",
-          "localizedDescription": "Song finder: ask the engine from the main actor",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build106/weavr-ios-1.0-build106.ipa",
-          "size": 33490370,
           "minOSVersion": "18.0"
         }
       ]
