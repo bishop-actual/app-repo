@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "10 Dec 11:36 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "11 Dec 07:42 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.122",
+          "buildVersion": "122",
+          "date": "2026-12-11T07:42:41Z",
+          "localizedDescription": "Shows keep their TheTVDB id: copies join by it, and TMDB is found from it\n\n- Silo's \"series-tvdb-…\" ids, Emby/Jellyfin's provider ids and Plex's\n  guids give a show's TheTVDB id, kept with it.\n- Copies sharing a TheTVDB id are one show unless their TMDB ids differ;\n  two different TheTVDB ids never join by name.\n- A show with a TheTVDB id and no TMDB one has its TMDB id found exactly\n  (TMDB's find, the TMDB key already set) before its poster is looked up,\n  rather than searched by name; that id then folds it with its other copies.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build122/weavr-ios-1.0-build122.ipa",
+          "size": 44418387,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.121",
           "buildVersion": "121",
@@ -144,15 +153,6 @@
           "localizedDescription": "Song finder: ask the engine from the main actor",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build106/weavr-ios-1.0-build106.ipa",
           "size": 33490370,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.104",
-          "buildVersion": "104",
-          "date": "2026-12-02T19:35:31Z",
-          "localizedDescription": "ThreadPlayer: live TV and radio start — a full sound renderer is ready\n\nThe Log had it: \"24\" (HEVC 720p, AAC) read 270 sound packets and had\n0.9s of sound with the renderer of the 2.0s it waited for; SiriusXM Hits\n1 read 518 (twelve seconds) and had 1.0s of 4.0s. Apple's sound renderer\ntakes only about a second of sound before it's playing — the rest waits\nin ThreadPlayer's own queue — so anything asking for more than that\nbefore it began (live channels and stations, 2 to 8 seconds, and every\nresume after waiting to buffer) never began. Films ask for one second,\nwhich is why they played.\n\nThe renderer full now counts as ready (the picture's layer the same,\nwith no sound): what's held back is still there in the queue.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build104/weavr-ios-1.0-build104.ipa",
-          "size": 33439193,
           "minOSVersion": "18.0"
         }
       ]
