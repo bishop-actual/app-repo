@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "11 Dec 20:18 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "11 Dec 20:40 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.126",
+          "buildVersion": "126",
+          "date": "2026-12-11T20:40:51Z",
+          "localizedDescription": "Silo: read a show's episodes season by season, as Silo's own app does\n\nSilo's Apple app never asks for a whole show's episode list: it reads\nthe show's seasons, then each season's episodes. That route is now the\nfirst one tried for every Silo show; the whole-show list (which 404s for\nshows Silo keeps under a TheTVDB id) is only the fallback. Logged only\nwhen a season comes back empty.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build126/weavr-ios-1.0-build126.ipa",
+          "size": 44444677,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.125",
           "buildVersion": "125",
@@ -144,15 +153,6 @@
           "localizedDescription": "WeavrLink: the More menu on its own, so it no longer flashes as the TV's updates come in",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build109/weavr-ios-1.0-build109.ipa",
           "size": 33520952,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.108",
-          "buildVersion": "108",
-          "date": "2026-12-02T21:51:40Z",
-          "localizedDescription": "Player: upright on a phone the controls fit the screen (no blown-up picture, times in view); skip and other buttons pressable across their whole area",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build108/weavr-ios-1.0-build108.ipa",
-          "size": 33511300,
           "minOSVersion": "18.0"
         }
       ]
