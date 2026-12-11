@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "10 Dec 11:35 GMT · Weavr on Apple TV",
+      "subtitle": "11 Dec 07:42 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.93",
+          "buildVersion": "93",
+          "date": "2026-12-11T07:42:30Z",
+          "localizedDescription": "Shows keep their TheTVDB id: copies join by it, and TMDB is found from it\n\n- Silo's \"series-tvdb-…\" ids, Emby/Jellyfin's provider ids and Plex's\n  guids give a show's TheTVDB id, kept with it.\n- Copies sharing a TheTVDB id are one show unless their TMDB ids differ;\n  two different TheTVDB ids never join by name.\n- A show with a TheTVDB id and no TMDB one has its TMDB id found exactly\n  (TMDB's find, the TMDB key already set) before its poster is looked up,\n  rather than searched by name; that id then folds it with its other copies.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build93/weavr-appletv-1.0-build93.ipa",
+          "size": 46941125,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.92",
           "buildVersion": "92",
@@ -291,15 +300,6 @@
           "date": "2026-12-02T18:29:42Z",
           "localizedDescription": "Player: its own slim volume level, not the system's in the Dynamic Island\n\nThe volume buttons during playback brought up iOS's indicator in the\nDynamic Island, over the picture. A system volume control is kept in the\nplayer, invisible and out of the way — which tells iOS the app shows the\nvolume itself — and the player shows its own slim level at the left for\na moment and a half each time the volume changes.",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build76/weavr-appletv-1.0-build76.ipa",
-          "size": 31613454,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.75",
-          "buildVersion": "75",
-          "date": "2026-12-02T18:03:10Z",
-          "localizedDescription": "Settings › Playback: a back-up player behind ThreadPlayer, off unless asked\n\nWith everything on ThreadPlayer, a channel or station it can't start\n(the radio's, and some channels', like \"24\" on Space Station) has nothing\nbehind it — VLC used to play those unseen. \"Back-up player\" (with\nThreadPlayer chosen; off as set, everything on ThreadPlayer): on, what\nThreadPlayer can't start plays on VLC, or Apple's player for HLS, and\nthe Log says so — Silo's too. For while ThreadPlayer's live start is\nbeing put right; the Log now says where it stops.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build75/weavr-appletv-1.0-build75.ipa",
           "size": 31613454,
           "minOSVersion": "18.0"
         }
