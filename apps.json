@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "11 Dec 20:39 GMT · Weavr on Apple TV",
+      "subtitle": "12 Dec 05:12 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.97",
+          "buildVersion": "97",
+          "date": "2026-12-12T05:12:43Z",
+          "localizedDescription": "Player: the time and when it ends, live while paused (iOS and tvOS)\n\n- iOS (phone, iPad and Duo): the time at the top right of the player\n  with \"Ends\" and the time a film or episode will finish beneath it, as\n  on Android; the end moves on with the clock while paused, and allows\n  for the playback speed. The system's own clock no longer shown beside it\n- Apple TV: the pause screen's \"ends ~\" moves on with the clock while it\n  stays paused too (the top bar's already did)",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build97/weavr-appletv-1.0-build97.ipa",
+          "size": 46968772,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.96",
           "buildVersion": "96",
@@ -292,15 +301,6 @@
           "localizedDescription": "Radio: spinner on play while tuning in; Shazam's 'not allowed' said plainly and not asked again",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build80/weavr-appletv-1.0-build80.ipa",
           "size": 31637576,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.79",
-          "buildVersion": "79",
-          "date": "2026-12-02T20:31:29Z",
-          "localizedDescription": "Song finder: ask the engine from the main actor",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build79/weavr-appletv-1.0-build79.ipa",
-          "size": 31636180,
           "minOSVersion": "18.0"
         }
       ]
