@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "11 Dec 20:40 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "12 Dec 05:12 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.127",
+          "buildVersion": "127",
+          "date": "2026-12-12T05:12:52Z",
+          "localizedDescription": "Player: the time and when it ends, live while paused (iOS and tvOS)\n\n- iOS (phone, iPad and Duo): the time at the top right of the player\n  with \"Ends\" and the time a film or episode will finish beneath it, as\n  on Android; the end moves on with the clock while paused, and allows\n  for the playback speed. The system's own clock no longer shown beside it\n- Apple TV: the pause screen's \"ends ~\" moves on with the clock while it\n  stays paused too (the top bar's already did)",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build127/weavr-ios-1.0-build127.ipa",
+          "size": 44452006,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.126",
           "buildVersion": "126",
@@ -144,15 +153,6 @@
           "localizedDescription": "WeavrLink: QR code on Apple TV opens the phone app, and more Android TV parity\n\n- Apple TV's WeavrLink screen shows a QR code (address and code, as Android TV)\n- The page it opens hands over to the Weavr app on iPhone/iPad (weavr://link),\n  which pairs itself; without the app the web remote carries on, remembered\n- iPhone app takes weavr://link only for a TV on the home network\n- New web page from Android TV's, with Apple's edits\n- Stream stats: codecs, frame rate, audio, reconnects, start time, failover\n- Picture setting kept separately for TV and for films and series\n- User agents, picture choices and pairing code sent to the page\n- Phone can open a show's page on the TV, or play it from where it was left\n- Locked categories kept off the phone's guide; programmes marked live\n- Folder choices: kinds offered per source, services, genres, artwork",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build110/weavr-ios-1.0-build110.ipa",
           "size": 33548304,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.109",
-          "buildVersion": "109",
-          "date": "2026-12-03T04:29:11Z",
-          "localizedDescription": "WeavrLink: the More menu on its own, so it no longer flashes as the TV's updates come in",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build109/weavr-ios-1.0-build109.ipa",
-          "size": 33520952,
           "minOSVersion": "18.0"
         }
       ]
