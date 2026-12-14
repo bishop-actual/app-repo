@@ -1,12 +1,12 @@
 # Download stats
 
-Updated 14 Dec 13:25 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
+Updated 14 Dec 14:26 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
 
 ## Overview
 
 | Platform | Newest build | Published | Last 24h | Last 7 days | All time |
 |---|---|---|--:|--:|--:|
-| iOS | 1.0.127 | 12 Dec 05:12 GMT | 33 | 399 | 732 |
+| iOS | 1.0.127 | 12 Dec 05:12 GMT | 37 | 403 | 736 |
 | tvOS | 1.0.97 | 12 Dec 05:12 GMT | 1 | 31 | 227 |
 | Android | 1.0.498 | 10 Dec 18:31 GMT | 1 | 13 | 102 |
 | Android dev | 1.0.497 | 10 Dec 06:38 GMT | 1 | 11 | 23 |
@@ -15,7 +15,7 @@ Updated 14 Dec 13:25 GMT, every hour. Counts are GitHub's downloads of each rele
 
 | Build | Published | Downloads |
 |---|---|--:|
-| iOS 1.0.127 | 12 Dec 05:12 GMT | 32 |
+| iOS 1.0.127 | 12 Dec 05:12 GMT | 36 |
 | Android dev 1.0.497 | 10 Dec 06:38 GMT | 1 |
 | Android 1.0.498 | 10 Dec 18:31 GMT | 1 |
 | iOS 1.0.126 | 11 Dec 20:40 GMT | 1 |
@@ -25,7 +25,7 @@ Updated 14 Dec 13:25 GMT, every hour. Counts are GitHub's downloads of each rele
 
 | Build | Published | Downloads |
 |---|---|--:|
-| iOS 1.0.127 | 12 Dec 05:12 GMT | 108 |
+| iOS 1.0.127 | 12 Dec 05:12 GMT | 112 |
 | iOS 1.0.120 | 10 Dec 01:34 GMT | 47 |
 | iOS 1.0.121 | 10 Dec 11:36 GMT | 46 |
 | iOS 1.0.122 | 11 Dec 07:42 GMT | 39 |
@@ -66,17 +66,17 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.127 | 12 Dec 05:12 GMT | 2d (now) | 108 | 46.1 | 108 |
-| 1.0.126 | 11 Dec 20:40 GMT | 9h | 27 | 12.2 | 33 |
+| 1.0.127 | 12 Dec 05:12 GMT | 2d (now) | 112 | 47.0 | 112 |
+| 1.0.126 | 11 Dec 20:40 GMT | 9h | 27 | 12.0 | 33 |
 | 1.0.125 | 11 Dec 20:18 GMT | 22m | 0 | 1.5 | 4 |
-| 1.0.124 | 11 Dec 15:45 GMT | 5h | 14 | 6.9 | 20 |
-| 1.0.122 | 11 Dec 07:42 GMT | 8h | 37 | 12.0 | 39 |
-| 1.0.121 | 10 Dec 11:36 GMT | 20h | 46 | 11.3 | 46 |
-| 1.0.120 | 10 Dec 01:34 GMT | 10h | 46 | 10.5 | 47 |
-| 1.0.118 | 9 Dec 19:26 GMT | 6h | 25 | 5.3 | 25 |
+| 1.0.124 | 11 Dec 15:45 GMT | 5h | 14 | 6.8 | 20 |
+| 1.0.122 | 11 Dec 07:42 GMT | 8h | 37 | 11.9 | 39 |
+| 1.0.121 | 10 Dec 11:36 GMT | 20h | 46 | 11.2 | 46 |
+| 1.0.120 | 10 Dec 01:34 GMT | 10h | 46 | 10.4 | 47 |
+| 1.0.118 | 9 Dec 19:26 GMT | 6h | 25 | 5.2 | 25 |
 | 1.0.117 | 9 Dec 15:03 GMT | 4h | 17 | 3.4 | 17 |
 | 1.0.116 | 9 Dec 13:09 GMT | 2h | 6 | 2.2 | 11 |
-| 1.0.115 | 9 Dec 05:30 GMT | 8h | 19 | 3.8 | 20 |
+| 1.0.115 | 9 Dec 05:30 GMT | 8h | 19 | 3.7 | 20 |
 | 1.0.113 | 8 Dec 09:23 GMT | 20h | 18 | 2.9 | 18 |
 | 1.0.112 | 3 Dec 19:55 GMT | 5d | 17 | 1.6 | 17 |
 | 1.0.111 | 3 Dec 19:05 GMT | 49m | 2 | 0.4 | 4 |
