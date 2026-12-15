@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "12 Dec 05:12 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "15 Dec 22:04 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.129",
+          "buildVersion": "129",
+          "date": "2026-12-15T22:04:15Z",
+          "localizedDescription": "Fix the Silo seek check's platform block splitting an if-else chain\n\nThe merged Silo seek re-anchoring had `#if canImport(VLCKit)` around an\n`} else if` branch, which Swift won't compile (Apple TV build 98). The\nVLC case is now its own check after the chain.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build129/weavr-ios-1.0-build129.ipa",
+          "size": 44478549,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.127",
           "buildVersion": "127",
@@ -144,15 +153,6 @@
           "localizedDescription": "Tendr: green up, red down; a grouped category stays in its group\n\n- Swipe to the top shows green, to the bottom red (phone app and web page)\n- A category named in a group (\"24/7 > Action\") goes to the top or bottom of\n  its group within its folder; nudging a place at a time still moves it out\n- Worked out from the TV's guide order on the phone (Android TV too); the\n  Apple TV checks it again from its own order",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build111/weavr-ios-1.0-build111.ipa",
           "size": 33592973,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.110",
-          "buildVersion": "110",
-          "date": "2026-12-03T10:29:40Z",
-          "localizedDescription": "WeavrLink: QR code on Apple TV opens the phone app, and more Android TV parity\n\n- Apple TV's WeavrLink screen shows a QR code (address and code, as Android TV)\n- The page it opens hands over to the Weavr app on iPhone/iPad (weavr://link),\n  which pairs itself; without the app the web remote carries on, remembered\n- iPhone app takes weavr://link only for a TV on the home network\n- New web page from Android TV's, with Apple's edits\n- Stream stats: codecs, frame rate, audio, reconnects, start time, failover\n- Picture setting kept separately for TV and for films and series\n- User agents, picture choices and pairing code sent to the page\n- Phone can open a show's page on the TV, or play it from where it was left\n- Locked categories kept off the phone's guide; programmes marked live\n- Folder choices: kinds offered per source, services, genres, artwork",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build110/weavr-ios-1.0-build110.ipa",
-          "size": 33548304,
           "minOSVersion": "18.0"
         }
       ]
