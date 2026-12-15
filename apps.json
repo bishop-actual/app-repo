@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "12 Dec 05:12 GMT · Weavr on Apple TV",
+      "subtitle": "15 Dec 21:41 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.99",
+          "buildVersion": "99",
+          "date": "2026-12-15T21:41:40Z",
+          "localizedDescription": "Fix the Silo seek check's platform block splitting an if-else chain\n\nThe merged Silo seek re-anchoring had `#if canImport(VLCKit)` around an\n`} else if` branch, which Swift won't compile (Apple TV build 98). The\nVLC case is now its own check after the chain.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build99/weavr-appletv-1.0-build99.ipa",
+          "size": 46992002,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.97",
           "buildVersion": "97",
@@ -292,15 +301,6 @@
           "localizedDescription": "Player: upright on a phone the controls fit the screen (no blown-up picture, times in view); skip and other buttons pressable across their whole area",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build81/weavr-appletv-1.0-build81.ipa",
           "size": 31635489,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.80",
-          "buildVersion": "80",
-          "date": "2026-12-02T20:57:59Z",
-          "localizedDescription": "Radio: spinner on play while tuning in; Shazam's 'not allowed' said plainly and not asked again",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build80/weavr-appletv-1.0-build80.ipa",
-          "size": 31637576,
           "minOSVersion": "18.0"
         }
       ]
