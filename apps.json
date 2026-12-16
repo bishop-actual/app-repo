@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "15 Dec 22:04 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "16 Dec 20:22 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.131",
+          "buildVersion": "131",
+          "date": "2026-12-16T20:22:02Z",
+          "localizedDescription": "Rename the tiles' source picker: its name clashed with the player's",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build131/weavr-ios-1.0-build131.ipa",
+          "size": 44681924,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.129",
           "buildVersion": "129",
@@ -144,15 +153,6 @@
           "localizedDescription": "iPhone and iPad: a source's Live TV categories put in order, with Tendr\n\n- Settings > Sources > Live TV categories edits the phone's own categories\n  as WeavrLink edits the TV's: each category and folder has a menu (tap\n  ••• or press and hold) to lock or unlock, move up or down, move a\n  category to another folder, and rename or merge a folder\n- Moving up or down keeps a bar at the bottom with up and down for the\n  same one, to take it several places without opening the menu again\n- Tendr: swipe a category or folder left to send it to the top, right to\n  the bottom, in green and red as on WeavrLink. A category stays in its\n  folder, and in its group (\"24/7 > Action\" among the other 24/7 ones)\n- A folder's switch in its header shows or hides everything in it\n- A category switched off says to switch it on to move it, rather than\n  \"Already at the top\"",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build112/weavr-ios-1.0-build112.ipa",
           "size": 33630157,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.111",
-          "buildVersion": "111",
-          "date": "2026-12-03T19:05:47Z",
-          "localizedDescription": "Tendr: green up, red down; a grouped category stays in its group\n\n- Swipe to the top shows green, to the bottom red (phone app and web page)\n- A category named in a group (\"24/7 > Action\") goes to the top or bottom of\n  its group within its folder; nudging a place at a time still moves it out\n- Worked out from the TV's guide order on the phone (Android TV too); the\n  Apple TV checks it again from its own order",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build111/weavr-ios-1.0-build111.ipa",
-          "size": 33592973,
           "minOSVersion": "18.0"
         }
       ]
