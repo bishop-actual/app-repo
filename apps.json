@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "15 Dec 21:41 GMT · Weavr on Apple TV",
+      "subtitle": "16 Dec 20:04 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.100",
+          "buildVersion": "100",
+          "date": "2026-12-16T20:04:32Z",
+          "localizedDescription": "Launch intro: the W woven in and out while Weavr starts, then the splash pops in\n\n- Muse's intro films (iPhone, iPhone Duo open, iPad, Apple TV) play full\n  screen at launch, silent, over start-up: the library's read and sources\n  checked behind them from the first moment.\n- When the film's played out it fades to the splash, whose logo and words\n  pop in, or straight to Home if it's ready by then.\n- A tap (or Menu on the Apple TV) skips it; Reduce Motion leaves it out, as\n  does Settings > Appearance > Intro on launch off; not played on a\n  launch in the background.\n- The launch screen takes the films' teal, so there's no flash before it.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build100/weavr-appletv-1.0-build100.ipa",
+          "size": 47097029,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.99",
           "buildVersion": "99",
@@ -292,15 +301,6 @@
           "localizedDescription": "WeavrLink: the More menu on its own, so it no longer flashes as the TV's updates come in",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build82/weavr-appletv-1.0-build82.ipa",
           "size": 31647541,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.81",
-          "buildVersion": "81",
-          "date": "2026-12-02T22:07:01Z",
-          "localizedDescription": "Player: upright on a phone the controls fit the screen (no blown-up picture, times in view); skip and other buttons pressable across their whole area",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build81/weavr-appletv-1.0-build81.ipa",
-          "size": 31635489,
           "minOSVersion": "18.0"
         }
       ]
