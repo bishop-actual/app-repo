@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "17 Dec 03:17 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "17 Dec 20:17 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.133",
+          "buildVersion": "133",
+          "date": "2026-12-17T20:17:04Z",
+          "localizedDescription": "Duo: back to full screen from split view fills the screen again\n\n- The iPhone app no longer asks iOS to keep it full screen only. On the\n  Duo, iOS still let it into split view, then left it drawn at that size\n  when it went back to full screen\n- The open Duo may turn as it's moved again where iOS decides the way\n  round in its windows; the player still turns itself where iOS won't",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build133/weavr-ios-1.0-build133.ipa",
+          "size": 44686074,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.132",
           "buildVersion": "132",
@@ -144,15 +153,6 @@
           "localizedDescription": "Fix the build: two types named PlaylistShare\n\nThe playlist download share (N-P1) was an actor named PlaylistShare, the\nsame name as the merge's PlaylistShare struct, so WeavrKit didn't compile.\nThe actor is now PlaylistDownloads, in a file of that name.\n\nAlso, found reading the app code the failed build never reached:\n- AppModel and RootView import Accessibility for AccessibilityNotification\n- The toast's time on screen is a let, not a var a Task captures\n- The source editor's commit() no longer declares locals with the same\n  names as the properties they copy",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build115/weavr-ios-1.0-build115.ipa",
           "size": 34386934,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.113",
-          "buildVersion": "113",
-          "date": "2026-12-08T09:24:04Z",
-          "localizedDescription": "App icon picker: symbol or text, plain or pattern\n\nSettings › Appearance › App icon offers four icons, from the new artwork:\nsymbol plain, symbol pattern, text plain and text pattern. Symbol plain\nis the standard icon on iPhone and iPad, text plain on Apple TV (its\nlayered icon and App Store icon now the wordmark); the other three are\nalternate icons on each. On Apple TV each is a layered stack, the mark\nin front of the background and pattern.",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build113/weavr-ios-1.0-build113.ipa",
-          "size": 34273958,
           "minOSVersion": "18.0"
         }
       ]
