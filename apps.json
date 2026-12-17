@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "16 Dec 20:04 GMT · Weavr on Apple TV",
+      "subtitle": "17 Dec 03:16 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.101",
+          "buildVersion": "101",
+          "date": "2026-12-17T03:16:43Z",
+          "localizedDescription": "Stop sound popping on MKV files: pieces of sound run on seamlessly\n\n- An MKV stamps its packets to the millisecond, and an AAC frame is 21.33\n  ms: each piece of decoded sound was placed by its rounded stamp, so it\n  overlapped or fell short of the one before by a fraction of a\n  millisecond, and every seam popped (anime on Silo, mostly AAC in MKV).\n- Decoded sound, and Dolby Digital passed through, now run on sample for\n  sample from the piece before; only a real jump (over 40 ms: a gap or a\n  seek) goes by the stamp.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build101/weavr-appletv-1.0-build101.ipa",
+          "size": 47096312,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.100",
           "buildVersion": "100",
@@ -292,15 +301,6 @@
           "localizedDescription": "WeavrLink: QR code on Apple TV opens the phone app, and more Android TV parity\n\n- Apple TV's WeavrLink screen shows a QR code (address and code, as Android TV)\n- The page it opens hands over to the Weavr app on iPhone/iPad (weavr://link),\n  which pairs itself; without the app the web remote carries on, remembered\n- iPhone app takes weavr://link only for a TV on the home network\n- New web page from Android TV's, with Apple's edits\n- Stream stats: codecs, frame rate, audio, reconnects, start time, failover\n- Picture setting kept separately for TV and for films and series\n- User agents, picture choices and pairing code sent to the page\n- Phone can open a show's page on the TV, or play it from where it was left\n- Locked categories kept off the phone's guide; programmes marked live\n- Folder choices: kinds offered per source, services, genres, artwork",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build83/weavr-appletv-1.0-build83.ipa",
           "size": 31706099,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.82",
-          "buildVersion": "82",
-          "date": "2026-12-03T04:28:49Z",
-          "localizedDescription": "WeavrLink: the More menu on its own, so it no longer flashes as the TV's updates come in",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build82/weavr-appletv-1.0-build82.ipa",
-          "size": 31647541,
           "minOSVersion": "18.0"
         }
       ]
