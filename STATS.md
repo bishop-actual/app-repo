@@ -1,13 +1,13 @@
 # Download stats
 
-Updated 31 Dec 12:24 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
+Updated 31 Dec 13:20 GMT, every hour. Counts are GitHub's downloads of each release file: a reinstall or an update in Feather counts again, and there is no per-device or per-person breakdown.
 
 ## Overview
 
 | Platform | Newest build | Published | Last 24h | Last 7 days | All time |
 |---|---|---|--:|--:|--:|
-| iOS | 1.0.133 | 17 Dec 20:16 GMT | 47 | 347 | 1272 |
-| tvOS | 1.0.101 | 17 Dec 03:16 GMT | 44 | 330 | 624 |
+| iOS | 1.0.133 | 17 Dec 20:16 GMT | 48 | 348 | 1273 |
+| tvOS | 1.0.101 | 17 Dec 03:16 GMT | 45 | 331 | 625 |
 | Android | 1.0.501 | 17 Dec 08:41 GMT | 0 | 4 | 118 |
 | Android dev | 1.0.509 | 25 Dec 14:52 GMT | 0 | 4 | 41 |
 
@@ -15,8 +15,8 @@ Updated 31 Dec 12:24 GMT, every hour. Counts are GitHub's downloads of each rele
 
 | Build | Published | Downloads |
 |---|---|--:|
-| tvOS 1.0.101 | 17 Dec 03:16 GMT | 7 |
-| iOS 1.0.133 | 17 Dec 20:16 GMT | 7 |
+| tvOS 1.0.101 | 17 Dec 03:16 GMT | 8 |
+| iOS 1.0.133 | 17 Dec 20:16 GMT | 8 |
 | tvOS 1.0.99 | 15 Dec 21:41 GMT | 3 |
 | iOS 1.0.129 | 15 Dec 22:04 GMT | 3 |
 | tvOS 1.0.79 | 2 Dec 20:31 GMT | 2* |
@@ -60,8 +60,8 @@ Updated 31 Dec 12:24 GMT, every hour. Counts are GitHub's downloads of each rele
 
 | Build | Published | Downloads |
 |---|---|--:|
-| iOS 1.0.133 | 17 Dec 20:16 GMT | 26 |
-| tvOS 1.0.101 | 17 Dec 03:16 GMT | 25 |
+| iOS 1.0.133 | 17 Dec 20:16 GMT | 27 |
+| tvOS 1.0.101 | 17 Dec 03:16 GMT | 26 |
 | tvOS 1.0.99 | 15 Dec 21:41 GMT | 21 |
 | iOS 1.0.129 | 15 Dec 22:04 GMT | 20 |
 | tvOS 1.0.86 | 8 Dec 09:23 GMT | 19 |
@@ -112,7 +112,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.133 | 17 Dec 20:16 GMT | 14d (now) | 73 | 5.3 | 73 |
+| 1.0.133 | 17 Dec 20:16 GMT | 14d (now) | 74 | 5.4 | 74 |
 | 1.0.132 | 17 Dec 03:17 GMT | 17h | 21 | 2.7 | 39 |
 | 1.0.131 | 16 Dec 20:21 GMT | 7h | 19 | 2.9 | 43 |
 | 1.0.129 | 15 Dec 22:04 GMT | 22h | 52 | 4.9 | 76 |
@@ -214,7 +214,7 @@ Newest first. **Newest for** is how long it was the newest build of its platform
 
 | Build | Published | Newest for | While newest | Per day | All time |
 |---|---|---|--:|--:|--:|
-| 1.0.101 | 17 Dec 03:16 GMT | 14d (now) | 43 | 3.0 | 43 |
+| 1.0.101 | 17 Dec 03:16 GMT | 14d (now) | 44 | 3.1 | 44 |
 | 1.0.100 | 16 Dec 20:04 GMT | 7h | 7 | 1.7 | 25 |
 | 1.0.99 | 15 Dec 21:41 GMT | 22h | 4 | 1.9 | 29 |
 | 1.0.97 | 12 Dec 05:12 GMT | 4d | 5 | 1.2 | 24 |
