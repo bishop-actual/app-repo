@@ -13,13 +13,22 @@
       "name": "Weavr iOS",
       "bundleIdentifier": "com.weavr.app",
       "developerName": "bishop-actual",
-      "subtitle": "17 Dec 20:17 GMT · Multi-source IPTV with automatic failover",
+      "subtitle": "2 Jan 08:18 GMT · Multi-source IPTV with automatic failover",
       "localizedDescription": "Weavr merges your M3U and Xtream sources into one library, removes duplicate channels and films across providers, and fails over to another source when a stream stalls. Includes a TV guide, films and series, continue watching, Picture in Picture, AirPlay, and WeavrLink, a remote for your Weavr TVs.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.137",
+          "buildVersion": "137",
+          "date": "2027-01-02T08:18:32Z",
+          "localizedDescription": "Chromecast: its views' file named apart from the library's CastViews\n\nThe iOS build failed: two files in one target named CastViews.swift.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build137/weavr-ios-1.0-build137.ipa",
+          "size": 44824232,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.133",
           "buildVersion": "133",
@@ -144,15 +153,6 @@
           "localizedDescription": "Open Duo rotate button: judged by the screen's shape, held once settled\n\n- Upright now means taller than wide, read from the window, not from the\n  name iOS gives the way round (a big folding screen may call wide\n  upright, which left the button thinking it had already turned)\n- The button turns the other way from whatever it faces now; where iOS\n  won't, the player turns itself either way, not only upright\n- The player opens on the open Duo as it is, its upright button state\n  read from the screen\n- The open Duo's pages are held once the window settles after unfolding\n  (not held to the folded screen's way mid-unfold); folding lets go\n- The Log line says the screen's size and which way iOS said it faced",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build116/weavr-ios-1.0-build116.ipa",
           "size": 34392915,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.115",
-          "buildVersion": "115",
-          "date": "2026-12-09T05:30:24Z",
-          "localizedDescription": "Fix the build: two types named PlaylistShare\n\nThe playlist download share (N-P1) was an actor named PlaylistShare, the\nsame name as the merge's PlaylistShare struct, so WeavrKit didn't compile.\nThe actor is now PlaylistDownloads, in a file of that name.\n\nAlso, found reading the app code the failed build never reached:\n- AppModel and RootView import Accessibility for AccessibilityNotification\n- The toast's time on screen is a let, not a var a Task captures\n- The source editor's commit() no longer declares locals with the same\n  names as the properties they copy",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-ios-1.0-build115/weavr-ios-1.0-build115.ipa",
-          "size": 34386934,
           "minOSVersion": "18.0"
         }
       ]
