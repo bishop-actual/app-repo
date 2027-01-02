@@ -161,13 +161,22 @@
       "name": "Weavr tvOS",
       "bundleIdentifier": "com.weavr.app.tv",
       "developerName": "bishop-actual",
-      "subtitle": "17 Dec 03:16 GMT · Weavr on Apple TV",
+      "subtitle": "2 Jan 08:01 GMT · Weavr on Apple TV",
       "localizedDescription": "Weavr for Apple TV: your merged IPTV library, TV guide, films and series with automatic failover between sources.",
       "iconURL": "https://raw.githubusercontent.com/bishop-actual/app-repo/main/icons/weavr.png?v=e9989785",
       "tintColor": "#57A7B3",
       "category": "entertainment",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.103",
+          "buildVersion": "103",
+          "date": "2027-01-02T08:01:47Z",
+          "localizedDescription": "Silo: the start request is given whether the player picks the soundtrack\n\nBoth builds failed: startOnce read picksAudio without being passed it.",
+          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build103/weavr-appletv-1.0-build103.ipa",
+          "size": 47149689,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.101",
           "buildVersion": "101",
@@ -292,15 +301,6 @@
           "localizedDescription": "Tendr: green up, red down; a grouped category stays in its group\n\n- Swipe to the top shows green, to the bottom red (phone app and web page)\n- A category named in a group (\"24/7 > Action\") goes to the top or bottom of\n  its group within its folder; nudging a place at a time still moves it out\n- Worked out from the TV's guide order on the phone (Android TV too); the\n  Apple TV checks it again from its own order",
           "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build84/weavr-appletv-1.0-build84.ipa",
           "size": 31709735,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.83",
-          "buildVersion": "83",
-          "date": "2026-12-03T10:29:15Z",
-          "localizedDescription": "WeavrLink: QR code on Apple TV opens the phone app, and more Android TV parity\n\n- Apple TV's WeavrLink screen shows a QR code (address and code, as Android TV)\n- The page it opens hands over to the Weavr app on iPhone/iPad (weavr://link),\n  which pairs itself; without the app the web remote carries on, remembered\n- iPhone app takes weavr://link only for a TV on the home network\n- New web page from Android TV's, with Apple's edits\n- Stream stats: codecs, frame rate, audio, reconnects, start time, failover\n- Picture setting kept separately for TV and for films and series\n- User agents, picture choices and pairing code sent to the page\n- Phone can open a show's page on the TV, or play it from where it was left\n- Locked categories kept off the phone's guide; programmes marked live\n- Folder choices: kinds offered per source, services, genres, artwork",
-          "downloadURL": "https://github.com/bishop-actual/app-repo/releases/download/weavr-appletv-1.0-build83/weavr-appletv-1.0-build83.ipa",
-          "size": 31706099,
           "minOSVersion": "18.0"
         }
       ]
